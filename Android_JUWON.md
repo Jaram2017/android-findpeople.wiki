@@ -1,0 +1,137 @@
+### 스터디 진행 - 이주원
+
+## 공부 책
+1. XML : XML 프로그래밍: 체계적으로 배우는 XML 원리와 응용, 한빛아카데미 (ISBN: 979-11-5664-181-0)
+2. 안드로이드: Android Studio를 활용한 안드로이드 프로그래밍, 한빛아카데미 (ISBN: 979-11-5664-248-0)
+
+## 2017-09-03
+### XML: Chapter 02 - XML 문법 기초
+
+![20170903-01](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170903-01.PNG)
+
+[XML 파일 예시]
+
+
+XML의 구조는 선언부, 데이터(+ 요소, 속성), 주석으로 되어 있다.
+
+1. XML 선언부
+XML 선언부는 아래와 같은 서식을 따른다. 선언부 선언 시 version 속성은 필수이며 encoding, standalone은 선택 표현이고 "<?xml"로 시작해야 하며 공백이 있어서는 안된다.
+
+```{.xml}
+<?xml version="버전" encoding="문자 코드" standalone="yes / no" ?>
+```
+
+2. XML 요소(Element) 및 속성(Attribute)
+XML 요소는 XML 문서 내에 데이터를 표현하기 위한 태그 정의와 데이터를 말한다. XML 속성은 정보나 데이터를 표현하기 위한 방법이다.
+요소를 만들 때 여는 태그가 있으면 닫는 태그도 있어야 하고 여는 태그는 <요소명>, 닫는 태그는 </요소명> 으로 자세한 것은 아래의 형식을 보자.
+
+```{.xml}
+<element1>데이터</element1>
+<element2 attribute="속성값">데이터</element2>
+<element3 attribute1="속성값" attribute2="속성값">데이터</element3>
+```
+
+![20170903-02](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170903-02.PNG)
+
+[안드로이드의 레이아웃 xml 예시 (구조만 보자.)]
+
+
+3. XML 주석(Comment)
+XML 주석은 아래와 같은 형식을 따른다. XML 주석은 XML 선언보다 먼저 사용할 수 없으며 다른 요소의 내부에 사용할 수 없다. 또한 주석 내부에 '--' 무나를 사용할 수 없다.
+
+```{.xml}
+<!--Comment-->
+```
+
+## 2017-09-06
+### XML: Chapter 02 - XML 네임스페이스
+XML 네임스페이스(namespace)란 한 문서 내에 중복해서 정의하고 있는 요소나 이름이 충돌하는 것을 해결하고, 각각의 요소명이나 속성명을 정확하게 인식하게 하는 방법이다.
+
+선언은 주로 접두사를 사용하여 선언하며, 이 경우 특정 요소에 대해 xmlns: (XML Name Space) 속성을 사용한다. 형식은 아래와 같다. 이 때, xmlns: 속성의 값은 어떠한 URI형식의 문자열이어야 한다. 주로 해당 요소나 속성에 대한 내용(혹은 XML 스키마)이 들어 있는 URL을 사용하지만 굳이 접속이 가능한 경로를 적지 않아도 된다. 즉, 가상의 URI로 작성할 수도 있다. (ex: http://www.aabbcd.org/xml)
+
+```{.xml}
+<prefix_name:element_name xmlns:prefix_name = "URI_Reference">
+```
+
+![20170906-01](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170906-01.PNG)
+
+[XML 네임스페이스를 사용한 예시. 여기에선 "st"와 "pf"라는 이름의 네임스페이스를 선언하여 사용했다.]
+
+
+### 안드로이드: Chapter 01 - 안드로이드 개발 환경 구축
+JDK 8 & Android Studio
+
+### 안드로이드: Chapter 02 - 안드로이드 애플리케이션 만들어보기
+
+Chapter 02에 적혀 있는 내용대로 앱을 간단히 생성해보았다.
+
+안드로이드앱 개발의 간단한 과정은 이렇다.
+
+1. 안드로이드 프로젝트 생성
+2. 화면 디자인 및 편집 (*.xml)
+3. Java 코드 작성 및 수정 (*.java)
+4. 프로젝트 실행 및 결과 확인 (실제 디바이스 or AVD)
+5. 정상 작동되면 넘어가고, 아니면 2나 3과정으로 돌아가기 (무한반복...)
+6. 안드로이드 애플리케이션 개발 완료
+
+그리고 프로그래밍 도중, ActionBarActivity가 deprecation되어 AppCompactActivity로 수정하길 권유된 것에 대해서 궁금했는데, 안드로이드 스튜디오에서 제공하는 Support Library는 22.1.0 버전까지는 ActionBarActivity를 모든 액티비티의 Base 클래스로 정해줬지만 그 이후 버전부터는 모든 액티비티가 AppCompactActivity를 Base 클래스로 사용하기 때문이라고 한다.
+
+## 2017-09-10
+
+### 안드로이드: Chapter 02 - 안드로이드 애플리케이션 만들어보기
+
+이 챕터의 BaseApp 예제를 작성해보았다. 오늘 위키에서는 BaseApp을 작성하면서 구석구석 모르는 점에 대해서 두서없이 설명한다.
+
+이 책의 예제는 주로 LinearLayout을 사용해서 처음 앱을 생성할 때 나오는 레이아웃인 android.support.constraint.ConstraintLayout (줄여서 ConstraintLayout) 대신에 LinearLayout을 사용하겠다.
+
+![20170910-01](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170910-01.PNG)
+
+[BaseApp 프로젝트의 activity_main.xml 일부. Button 컴포넌트에 대한 사진이다.]
+
+컴포넌트의 ID를 지정하는 방법은 android:id="@+id/지정ID"이다. @은 리소스에서 참조하라는 의미이며 @+는 리소스에 추가하라는 의미이다. 그러므로 android:id="@+id/지정ID" 를 해석해보면 android 네임스페이스의 id 속성은 id라는 리소스에서 참조하되 뒤에 적힌 지정ID를 id 리소스에 추가하라는 뜻이 된다.
+
+다른 문구로 android:text="@string/strBtn1" 도 있는데 이를 해석해보면 android 네임스페이스의 text 속성은 string이라는 리소스의 strBtn1 요소를 참조한다는 뜻이다. 이 경우 +가 없으니 존재하는 요소를 참조해야 하는데 만일 string 리소스에 strBtn1 요소가 없다면 오류가 발생한다. 다음과 같이 string 리소스(res/values/strings.xml)에 다음과 같은 데이터가 있어야 오류가 나지 않는다.
+
+![20170910-02](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170910-02.PNG)
+
+[BaseApp 프로젝트의 strings.xml]
+
+
+
+컴포넌트를 사용하기 위해서는 Java 코드에서 수정을 해야 하는데 Java 코드에서 접근하기 위해서 컴포넌트에 대한 멤버변수를 하나 만든다. 그 다음 그 변수에 findViewById() 메서드를 사용하여 xml 파일과 변수를 연결시킨다. 단순히 findViewById()만 쓰면 자료형이 다르기 때문에 해당 컴포넌트 자료형으로 형변환을 해 주어야 한다.
+
+![20170910-03](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170910-03.PNG)
+
+[BaseApp 프로젝트의 MainActivity.java]
+
+다음은 그 컴포넌트에 클리할 시 발동할 이벤트에 대해 정의하는 코드이다. 형식은 이렇다.
+
+```{.java}
+컴포넌트.set이벤트리스너(new View.이벤트리스너() {@Override public void 오버라이드 메서드(View 뷰) { 동작할 코드 }});
+```
+
+사진을 보면서 설명하겠다. 버튼을 클릭했을 때 작동하는 클래스를 익명 내부 클래스로 정의했다. onClick() 메서드는 버튼을 클릭했을 때 실제로 작동하는 오버라이드된 메서드로, 이 내부에 버튼을 클릭할 때 작동하는 코드를 작성하면 된다.
+
+![20170910-04](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170910-04.PNG)
+
+[MainActivity.java의 Toast]
+
+이 때, 작동하는 코드는 Toast.makeText() 인데 이는 화면에서 잠깐 나타나는 메시지를 나오게 해주는 메서드이다. 이 코드가 작동되면 이러한 화면이 나온다.
+
+![20170910-05](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170910-05.png)
+
+[실제 안드로이드 앱 상에서 나타나는 토스트 메시지]
+
+Toast.makeText() 의 형식은 이렇다.
+
+```{.java}
+Toast.makeText(getApplicationContext(), 출력할 메시지 내용, 짧게(Toast.LENGTH_SHORT) or 길게(Toast.LENGTH_LONG) 나타내기).show();
+```
+
+getApplicationContext() 메서드는 현재 애플리케이션의 컨텍스트를 가져오는 메서드이다.
+
+![20170910-06](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170910-06.PNG)
+
+[BaseApp 프로젝트의 R.java]
+
+그리고 findViewById(R.id.button1) 에서 "R"이 무엇을 뜻하는지 간단히 설명하겠다. "R"은 하나의 클래스이며 레이아웃 파일(예: activity_main.xml), strings.xml에 들어있는 문자열, 버튼 등의 id, 이미지 파일의 id 등은 모드두 "R 클래스"에 자동으로 등록된다. 전에 strings.xml에 한 문자열도 R.string.strBtn1으로 접근할 수 있다. R.java에 등록된 것은 모두 자동으로 등록되며, 각각 고유의 16진수 상수를 정의해주는데 "절대" 직접 수정하면 안 된다.
