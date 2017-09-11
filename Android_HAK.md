@@ -1,9 +1,4 @@
-# [Android_findpeople](https://github.com/Jaram2017/Android_findpeople)로 repository이동.  
-  
-  
-  
-  
-스터디 진행 -정성학  
+ 스터디 진행 -정성학  
 # [progress]  
 
 # [앱의 구조가 보여서 개발 방향이 보이는 정도의 공부가 목표.]  
