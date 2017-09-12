@@ -157,3 +157,26 @@ https://stackoverflow.com/questions/3769762/web-colors-in-an-android-color-xml-r
 ![20170911-02](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170911-02.jpg)
 
 [FourButton 앱의 스크린샷]
+
+## 2017-09-12
+### 안드로이드: Chapter 02 - 문제풀이2
+
+오늘도 어제와 같이 Chapter 2의 연습문제의 7번 문제에 나오는 앱을 만들어보았다. 문제의 내용은 대충 말하자면 EditText, Button, Radio, ImageView 들을 넣고 기능을 수행하는 앱이다. 이번에 나오는 새로운 내용은 EditText와 라디오 버튼을 바꿀 때 마다 이미지가 바뀐다는 것.
+
+EditText(쉽다.), 라디오 버튼 바꿀 시 이미지 바뀌는 것 빼고는 전부 전에서 했던 것들을 그대로 활용해서 만들 수 있다.
+
+라디오와 이미지에 대한 Java 코드를 설명하겠다.
+
+라디오에 대해 클릭한 항목이 바뀌면 동작하는 기능은 라디오버튼 각각에 이벤트 리스너를 장착하는 것보다는 그 상위 요소인 라디오그룹에 이벤트 리스너를 장착하는 것이 효율적이다. 이때 사용하는 이벤트 리스너는 setOnCheckedChangeListener이다. 그리고 파라미터로 들어가는 문구는 View.OnCheckedChangeListener()가 아니라(존재하지 않는다.) RadioGroup.OnCheckedChangeListener()이어야 한다. 
+
+내부에 오버라이드되는 메서드는 onCheckedChanged(RadioGroup group, int checkedId)이고 checkedId는 xml에서 라디오버튼마다 부여한 id값을 말한다. 이 것을 가지고 이제 switch문을 이용하여 해당 항목으로 눌릴 경우 그 코드로 이동해 각자의 기능을 수행하게 된다.
+
+![20170912-01](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170912-01.PNG)
+
+[RadioGroup의 이벤트 리스너를 사용한 Java 코드]
+
+그리고 이미지 뷰의 이미지를 바꾸는 코드는 imageView.setImageResource(R.drawable.파일이름); 이다.
+
+![20170912-02](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170912-02.jpg)
+
+[연습문제 4-2의 스크린샷]
