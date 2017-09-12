@@ -177,6 +177,6 @@ EditText(쉽다.), 라디오 버튼 바꿀 시 이미지 바뀌는 것 빼고는
 
 그리고 이미지 뷰의 이미지를 바꾸는 코드는 imageView.setImageResource(R.drawable.파일이름); 이다.
 
-![20170912-02](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170912-02.jpg)
+![20170912-02](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170912-02.png)
 
 [연습문제 4-2의 스크린샷]
