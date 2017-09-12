@@ -114,3 +114,47 @@ ex) android:baselineAlignedChildIndex="0"
 
 
 
+# [09/12]  
+< layout공통 >  
+"View는 유저에게 보여지는 하나의 화면 단위"라고 생각 할 수 있다.  
+그러므로 view를 상속 받으면 유저들이 볼 수 있다고 생각하면 된다.  
+  
+  
+- 안드로이드에서 사용되는 단위 -  
+px: 픽셀
+in: 인치
+mm: 밀리미터
+pt: 포인트
+dp(dip): 밀도에 따른 크기   
+sp(sip): 폰트의 가변적 크기  
+  
+미리 정의된 속성 값  
+* match_parent: 부모의 주어진 크기를 전부 채운다.
+* warp_content: 내부에 있는 view만큼 크기를 맞춘다.
+    
+패딩(android:padding): view와 view안에 포함된 view의 간격 설정. 안쪽여백  
+마진(android:layout_margin): 부모view와 자신과의 간격 설정. 바깥여백  
+  
+<View에서 사용되는 속성들>
+xml에서 id값 설정  
+ex) android:id="@+id/my_btn"  
+* @: xml 구문분석기가 문자열을 분석해서 해당 문자열이 ID리소스로써 사용되어야 한다는 것을 지시하는것  
+* +: (R.java파일에)새로운 리소스 이름을 추가해야 한다는것을 의미한다.(id문자열에 '+'가 없는경우는 기존에 선언된 id값을 사용하겠다는 의미이다. ex) android:id="@id/test" =>먼저 test라는 id가 미리 선언 되어야 하며 선언된 id중 test를 사용하겠다는 뜻이다.)  
+  
+  
+  
+- Relative_Layout -  
+<Relative layout의 상속 계층도>  
+ java.lang.Object  
+  -android.view.View  
+   -android.view.ViewGroup  
+    -android.widget.RelativeLayout  
+  
+배치 관련 속성을 지정하지 않은 view위젯을 추가하면 그 view위젯은 RelativeLayout의 왼쪽위에 표시된다.  
+배치 관련 속성을 지정하지 않은 위젯을 하나 더 추가하면 나중에 추가된 view위젯이 먼저 추가됐던 view위젯 위에 오버랩되어 표시된다.  
+  
+![](https://github.com/Jaram2017/Android_findpeople/blob/SungHak/image_hak/Relativelayout.PNG?raw=true)  
+![](https://github.com/Jaram2017/Android_findpeople/blob/SungHak/image_hak/Relativelayout2.PNG?raw=true)  
+  
+* Relative Layout의 속성  
+![](https://github.com/Jaram2017/Android_findpeople/blob/SungHak/image_hak/Relativelayout3.PNG?raw=true)  
