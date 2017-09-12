@@ -135,3 +135,25 @@ getApplicationContext() 메서드는 현재 애플리케이션의 컨텍스트�
 [BaseApp 프로젝트의 R.java]
 
 그리고 findViewById(R.id.button1) 에서 "R"이 무엇을 뜻하는지 간단히 설명하겠다. "R"은 하나의 클래스이며 레이아웃 파일(예: activity_main.xml), strings.xml에 들어있는 문자열, 버튼 등의 id, 이미지 파일의 id 등은 모드두 "R 클래스"에 자동으로 등록된다. 전에 strings.xml에 한 문자열도 R.string.strBtn1으로 접근할 수 있다. R.java에 등록된 것은 모두 자동으로 등록되며, 각각 고유의 16진수 상수를 정의해주는데 "절대" 직접 수정하면 안 된다.
+
+## 2017-09-11
+
+### 안드로이드: Chapter 02 - 문제풀이1
+
+오늘은 Chapter 2의 직접 풀어보기 2-3에 있는 FourButton 앱 만들기 문제를 풀어보았다. 문제를 간단히 설명하면 MainActivity에 버튼 4개를 넣고 각각의 배경을 다르게 한 다음 기능을 넣는 것이다.
+
+9월 10일 예제를 이해했다면 그 코드의 형식을 그대로 이용해 제작할 수 있다. 다만 몇몇의 새로운 내용이 있다.
+
+하나는 버튼 배치에 관한 것이다. xml에 단순히 버튼만 4개를 넣는다면 그 4개의 버튼이 같은 위치에 배치돼 전부 겹치게 된다. 이럴 때에는 버튼의 상위 요소인 LinearLayout에 속성을 하나 넣어야 한다. android:orientation이란 속성이다. 이 속성을 이용하여 가로로 차례로 배치할지, 세로로 차례로 배치할지 정하게 된다. 이 문제에는 버튼을 세로로 배치할 것이므로 android:orientation="vertical"이라는 값을 넣었다. (가로는 "horizontal"이다.)
+
+그리고 다른 하나는 버튼 배경설정인데, 책에서는 버튼의 배경색을 Java코드에서 변경하라 했지만, Java 코드에서 디자인을 설정하면 코드가 지저분해 보이므로(내 의견.) xml에서 수정하려고 해보았으나, android:backround="@color/red" 처럼 되어야 하는데 되지 않았다. 자세히 알아보니 values/colors.xml에 red나 blue 등의 정보가 없었던 것. 그래서 컬러 xml 데이터를 구해서 사용했다.아래는 인터넷에서 구해온 컬러 정보가 담긴 링크이다. xml에서 색을 수정하고 싶다면 이 데이터를 colors.xml에 넣어라.
+
+https://stackoverflow.com/questions/3769762/web-colors-in-an-android-color-xml-resource-file
+
+![20170911-01](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170911-01.PNG)
+
+[colors.xml의 데이터 일부]
+
+![20170911-02](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170911-02.jpg)
+
+[FourButton 앱의 스크린샷]
