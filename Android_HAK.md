@@ -158,3 +158,19 @@ ex) android:id="@+id/my_btn"
   
 * Relative Layout의 속성  
 ![](https://github.com/Jaram2017/Android_findpeople/blob/SungHak/image_hak/Relativelayout3.PNG?raw=true)  
+
+
+
+# [09/15]  
+- git -  
+commit message에 "closes #(issue number)"(ex- "closes #12")를 치면 커밋한 브랜치가 master브랜치로 합쳐질때 이슈도 닫힌다.  
+  
+  
+- Relative layout -  
+< Alignment(맞춤정렬) >  
+  
+>문제점<  
+기준 view 아래에 위치하면서(layout_below) alignBottom을 하면 view가 보이지 않는다.(issues #1)  
+
+<start, end>  
+시스템 언어설정이 한국어라면 start=left, end=right와 동일하다. 한국어가 기본적으로 LTR(left to right), 왼쪽에서 오른쪽으로 읽고 쓰는 구조라서 컨텐츠의 start가 left이고 end가 right이다. 하지만 RTL(right to left)언어를 쓰는 나라는 start와 end가 반대이다. 그러므로 일반적인 상황에서는 left, right보다는 star, end를 써야 좋다.
