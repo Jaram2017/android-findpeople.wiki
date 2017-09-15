@@ -169,6 +169,8 @@ repository에 한번에 올릴수있는 파일하나의 용량은 100MB다.
   
 - Relative layout -  
 < Alignment(맞춤정렬) >  
+Alignment속성  
+![](https://github.com/Jaram2017/Android_findpeople/blob/SungHak/image_hak/relative%20alignment%EC%86%8D%EC%84%B1.PNG?raw=true)  
   
 >문제점  
 기준 view 아래에 위치하면서(layout_below) alignBottom을 하면 view가 보이지 않는다.(issues #1)  
