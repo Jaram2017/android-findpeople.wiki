@@ -24,8 +24,8 @@ margin: parent view와 자신과의 간격 설정.(바깥여백)
   
   
     
-View에서 사용되는 속성들  
-* xml에서 id값 설정(ex- android:id="@+id/my_btn")  
+{View에서 사용되는 속성들}  
+xml에서 id값 설정(ex- android:id="@+id/my_btn")  
 > @: xml구문분석기가 문자열을 분석해서 해당 문자열이 ID resource로써 사용되어야 한다는 것을 지시하는것  
 > +: (R.java파일에) 새로운 resource 이름을 추가해야 한다는 것을 의미한다  
 > ex- android:id="id@/test" => 먼저 test라는 id가 미리 선언이 되어야 하면 선언된 id들 중에 test라는 id를 사용하겠다는 것이다.  
