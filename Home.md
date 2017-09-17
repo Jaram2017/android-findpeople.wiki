@@ -4,7 +4,7 @@
   
 ## [목차]
 ### 1. Frontend Progress  
--[Android Hak](https://github.com/Jaram2017/Android_findpeople/wiki/Android_HAK)  
+-[progress(Hak)](https://github.com/Jaram2017/Android_findpeople/wiki/Android_HAK)  
 -[Android Juwon](https://github.com/Jaram2017/Android_findpeople/wiki/Android_JUWON)  
 -[Android Suji](https://github.com/Jaram2017/Android_findpeople/wiki/Android_SUJI)  
   
