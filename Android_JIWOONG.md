@@ -14,10 +14,9 @@
 [09/17]
 이전에 학습했던
 Java 클래스와 상속에 대해서 간단하게 정리하고 복습
-[자바학습](https://i.imgur.com/GO5ZBYk.png)
+[Imgur](https://i.imgur.com/GO5ZBYk.png)
 
 
 
 JavaFx로 간단하게 시스템 구현해보기
-[SimplelyjavaFx](https://i.imgur.com/ursXw5J.png)
-
+[Imgur](https://i.imgur.com/ursXw5J.png)
