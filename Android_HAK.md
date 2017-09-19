@@ -34,8 +34,8 @@ xml에서 id값 설정(ex- android:id="@+id/my_btn")
   
   
 ### [배경 색]  
-> android:background="..."  
-> ...에 색상 표 입력 ex) #FF01A3  
+> android:background="색상표"  
+> 색상 표 예시 ex) #FF01A3  
   
   
 ### [텍스트]  
