@@ -195,6 +195,14 @@ gravity를 적용해서 button안의 text위치를 조정했다.
 * weight를 쓸때는 layout이 wrap_content가 아닌 match_parent를 써야한다. ex) 1평짜리공간에 tv소파침대책상등을 놓으라고하는꼴  
   
 * layout안에 layout을 넣을수 있다.  
-> ex) "<Linearlayout><Linearlayout></Linearlayout><Linearlayout></Linearlayout></Linearlayout>"  
+> Linearlayout
+> 
+>   Linearlayout
+>   /Linearlayout
+>
+>   Linearlayout
+>   /Linearlayout
+> 
+> /Linearlayout
     
 # [Top](https://github.com/Jaram2017/Android_findpeople/wiki/Android_HAK)
