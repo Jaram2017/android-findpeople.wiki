@@ -197,11 +197,11 @@ gravity를 적용해서 button안의 text위치를 조정했다.
 * layout안에 layout을 넣을수 있다.  
 > Linearlayout
 > 
->   Linearlayout
->   /Linearlayout
+> .    Linearlayout
+> .    /Linearlayout
 >
->   Linearlayout
->   /Linearlayout
+> .    Linearlayout
+> .    /Linearlayout
 > 
 > /Linearlayout
     
