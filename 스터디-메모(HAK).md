@@ -1,7 +1,6 @@
 # 공부를 해야 할 내용들을 기록  
   
-[xml]
-
+[xml]  
 linear layout  
 relative layout  
 grid layout  
@@ -13,7 +12,6 @@ drawer layout, drawer
 tool bar(최신) = action bar  
   
 [java]  
-  
 activity  
 button click listen  
 list view(어렵), grid view 자바와 함께, 다른 layout을 함께 공부.  
