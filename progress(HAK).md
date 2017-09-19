@@ -178,6 +178,17 @@ Alignment속성
 <start, end>  
 시스템 언어설정이 한국어라면 start=left, end=right와 동일하다. 한국어가 기본적으로 LTR(left to right), 왼쪽에서 오른쪽으로 읽고 쓰는 구조라서 컨텐츠의 start가 left이고 end가 right이다. 하지만 RTL(right to left)언어를 쓰는 나라는 start와 end가 반대이다. 그러므로 일반적인 상황에서는 left, right보다는 star, end를 써야 좋다.  
   
+# [09/19]  
+wunderlist앱 초기화면 같은 레이아웃을 만들어 봤습니다. 18~19일  
+![](https://github.com/Jaram2017/Android_findpeople/blob/SungHak/image_hak/homework_img/20170919_result/Screenshot_2017-09-19-20-23-23.png?raw=true)"내 정보", "아 안해요"앱  
+![](https://github.com/Jaram2017/Android_findpeople/blob/SungHak/image_hak/homework_img/20170919_result/Screenshot_2017-09-19-20-24-47.png?raw=true)  
+![](https://github.com/Jaram2017/Android_findpeople/blob/SungHak/image_hak/homework_img/20170919_result/Screenshot_2017-09-19-20-24-50.png?raw=true)  
+[뼈대]  
+안드로이드 스튜디오에서 프로젝트를 만들 때 선택할 수 있는 'Navigation Drawer Activity'를 사용했고 기본 화면은 LinearLayout을 사용했다.  
   
+[화면구성]  
+툴바, float버튼은 'Navigation Drawer Activity'로 설정하면 기본적으로 구성된다.  
+layout은 button view로만 구성했고 weightSum을 10으로 했고 각 view는 weight를 1로했다.  
+gravity를 적용해서 button안의 text위치를 조정했다.   
   
 # [Top](https://github.com/Jaram2017/Android_findpeople/wiki/Android_HAK)
