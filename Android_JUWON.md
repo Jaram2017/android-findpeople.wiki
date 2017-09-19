@@ -7,7 +7,7 @@
 ## 2017-09-03
 ### XML: Chapter 02 - XML 문법 기초
 
-![20170903-01](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170903-01.PNG)
+![20170903-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20170903-01.PNG)
 
 [XML 파일 예시]
 
@@ -31,7 +31,7 @@ XML 요소는 XML 문서 내에 데이터를 표현하기 위한 태그 정의�
 <element3 attribute1="속성값" attribute2="속성값">데이터</element3>
 ```
 
-![20170903-02](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170903-02.PNG)
+![20170903-02](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20170903-02.PNG)
 
 [안드로이드의 레이아웃 xml 예시 (구조만 보자.)]
 
@@ -53,7 +53,7 @@ XML 네임스페이스(namespace)란 한 문서 내에 중복해서 정의하고
 <prefix_name:element_name xmlns:prefix_name = "URI_Reference">
 ```
 
-![20170906-01](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170906-01.PNG)
+![20170906-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20170906-01.PNG)
 
 [XML 네임스페이스를 사용한 예시. 여기에선 "st"와 "pf"라는 이름의 네임스페이스를 선언하여 사용했다.]
 
@@ -84,7 +84,7 @@ Chapter 02에 적혀 있는 내용대로 앱을 간단히 생성해보았다.
 
 이 책의 예제는 주로 LinearLayout을 사용해서 처음 앱을 생성할 때 나오는 레이아웃인 android.support.constraint.ConstraintLayout (줄여서 ConstraintLayout) 대신에 LinearLayout을 사용하겠다.
 
-![20170910-01](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170910-01.PNG)
+![20170910-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20170910-01.PNG)
 
 [BaseApp 프로젝트의 activity_main.xml 일부. Button 컴포넌트에 대한 사진이다.]
 
@@ -92,7 +92,7 @@ Chapter 02에 적혀 있는 내용대로 앱을 간단히 생성해보았다.
 
 다른 문구로 android:text="@string/strBtn1" 도 있는데 이를 해석해보면 android 네임스페이스의 text 속성은 string이라는 리소스의 strBtn1 요소를 참조한다는 뜻이다. 이 경우 +가 없으니 존재하는 요소를 참조해야 하는데 만일 string 리소스에 strBtn1 요소가 없다면 오류가 발생한다. 다음과 같이 string 리소스(res/values/strings.xml)에 다음과 같은 데이터가 있어야 오류가 나지 않는다.
 
-![20170910-02](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170910-02.PNG)
+![20170910-02](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20170910-02.PNG)
 
 [BaseApp 프로젝트의 strings.xml]
 
@@ -112,7 +112,7 @@ Chapter 02에 적혀 있는 내용대로 앱을 간단히 생성해보았다.
 
 사진을 보면서 설명하겠다. 버튼을 클릭했을 때 작동하는 클래스를 익명 내부 클래스로 정의했다. onClick() 메서드는 버튼을 클릭했을 때 실제로 작동하는 오버라이드된 메서드로, 이 내부에 버튼을 클릭할 때 작동하는 코드를 작성하면 된다.
 
-![20170910-04](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170910-04.PNG)
+![20170910-04](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20170910-04.PNG)
 
 [MainActivity.java의 Toast]
 
@@ -130,7 +130,7 @@ Toast.makeText(getApplicationContext(), 출력할 메시지 내용, 짧게(Toast
 
 getApplicationContext() 메서드는 현재 애플리케이션의 컨텍스트를 가져오는 메서드이다.
 
-![20170910-06](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170910-06.PNG)
+![20170910-06](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20170910-06.PNG)
 
 [BaseApp 프로젝트의 R.java]
 
@@ -150,11 +150,11 @@ getApplicationContext() 메서드는 현재 애플리케이션의 컨텍스트�
 
 https://stackoverflow.com/questions/3769762/web-colors-in-an-android-color-xml-resource-file
 
-![20170911-01](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170911-01.PNG)
+![20170911-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20170911-01.PNG)
 
 [colors.xml의 데이터 일부]
 
-![20170911-02](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170911-02.jpg)
+![20170911-02](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20170911-02.jpg)
 
 [FourButton 앱의 스크린샷]
 
@@ -171,12 +171,12 @@ EditText(쉽다.), 라디오 버튼 바꿀 시 이미지 바뀌는 것 빼고는
 
 내부에 오버라이드되는 메서드는 onCheckedChanged(RadioGroup group, int checkedId)이고 checkedId는 xml에서 라디오버튼마다 부여한 id값을 말한다. 이 것을 가지고 이제 switch문을 이용하여 해당 항목으로 눌릴 경우 그 코드로 이동해 각자의 기능을 수행하게 된다.
 
-![20170912-01](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170912-01.PNG)
+![20170912-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20170912-01.PNG)
 
 [RadioGroup의 이벤트 리스너를 사용한 Java 코드]
 
 그리고 이미지 뷰의 이미지를 바꾸는 코드는 imageView.setImageResource(R.drawable.파일이름); 이다.
 
-![20170912-02](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170912-02.png)
+![20170912-02](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20170912-02.png)
 
 [연습문제 4-2의 스크린샷]
