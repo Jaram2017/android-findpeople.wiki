@@ -18,13 +18,14 @@
 [미리 정의된 속성 값]  
 > match_parent: parent의 주어진 크기를 전부 채운다.  
 > warp_content: 내부에 있는 view만큼 크기를 맞춘다.
-  
-padding: view 와 view안에 포함된 view의 간격 설정.(안쪽여백)  
-margin: parent view와 자신과의 간격 설정.(바깥여백)  
 ![](https://github.com/Jaram2017/Android_findpeople/blob/SungHak/image_hak/layout%EA%B3%B5%ED%86%B5.PNG?raw=true)  
   
+[마진과 패딩]  
+padding: view 와 view안에 포함된 view의 간격 설정.(안쪽여백)  
+margin: parent view와 자신과의 간격 설정.(바깥여백)  
   
-    
+  
+  
 [View에서 사용되는 속성들]  
 xml에서 id값 설정(ex- android:id="@+id/my_btn")  
 > @: xml구문분석기가 문자열을 분석해서 해당 문자열이 ID resource로써 사용되어야 한다는 것을 지시하는것  
