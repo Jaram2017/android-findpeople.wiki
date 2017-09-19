@@ -180,9 +180,11 @@ Alignment속성
   
 # [09/19]  
 wunderlist앱 초기화면 같은 레이아웃을 만들어 봤습니다. 18~19일  
-![](https://github.com/Jaram2017/Android_findpeople/blob/SungHak/image_hak/homework_img/20170919_result/Screenshot_2017-09-19-20-23-23.png?raw=true)"내 정보", "아 안해요"앱  
-![](https://github.com/Jaram2017/Android_findpeople/blob/SungHak/image_hak/homework_img/20170919_result/Screenshot_2017-09-19-20-24-47.png?raw=true)  
-![](https://github.com/Jaram2017/Android_findpeople/blob/SungHak/image_hak/homework_img/20170919_result/Screenshot_2017-09-19-20-24-50.png?raw=true)  
+[아이콘화면](https://github.com/Jaram2017/Android_findpeople/blob/SungHak/image_hak/homework_img/20170919_result/Screenshot_2017-09-19-20-23-23.png?raw=true)"내 정보", "아 안해요"앱  
+[첫화면]
+(https://github.com/Jaram2017/Android_findpeople/blob/SungHak/image_hak/homework_img/20170919_result/Screenshot_2017-09-19-20-24-47.png?raw=true)  
+[메뉴버튼화면]
+(https://github.com/Jaram2017/Android_findpeople/blob/SungHak/image_hak/homework_img/20170919_result/Screenshot_2017-09-19-20-24-50.png?raw=true)  
 [뼈대]  
 안드로이드 스튜디오에서 프로젝트를 만들 때 선택할 수 있는 'Navigation Drawer Activity'를 사용했고 기본 화면은 LinearLayout을 사용했다.  
   
@@ -197,11 +199,11 @@ gravity를 적용해서 button안의 text위치를 조정했다.
 * layout안에 layout을 넣을수 있다.  
 > Linearlayout
 > 
-> .    Linearlayout
-> .    /Linearlayout
+>     Linearlayout
+>     /Linearlayout
 >
-> .    Linearlayout
-> .    /Linearlayout
+>     Linearlayout
+>     /Linearlayout
 > 
 > /Linearlayout
     
