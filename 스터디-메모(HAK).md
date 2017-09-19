@@ -2,24 +2,23 @@
   
 [xml]
 
-linear layout
-relative layout
-grid layout
-table layout(지금은 쓰이지 않는다.)
-list layout
-button
-spinner
-drawer layout, drawer
-tool bar(최신) = action bar
-
-[java]
-
-activity
-button click listen
-list view(어렵), grid view 자바와 함께, 다른 layout을 함께 공부.
-life-cycle(생명주기)
-fragment
-마무리. 개발스타일 or React공부
+linear layout  
+relative layout  
+grid layout  
+table layout(지금은 쓰이지 않는다.)  
+list layout  
+button  
+spinner  
+drawer layout, drawer  
+tool bar(최신) = action bar  
+  
+[java]  
+  
+activity  
+button click listen  
+list view(어렵), grid view 자바와 함께, 다른 layout을 함께 공부.  
+life-cycle(생명주기)  
+fragment  
   
 # [17/09/19]  
 * 안드로이드 스튜디오에서 프로젝트를 생성할 때 'Navigation Drawer Activity'를 선택하면 기본적으로 생성되는 요소들에 대해 공부가 필요.  
