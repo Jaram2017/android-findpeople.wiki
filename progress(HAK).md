@@ -191,4 +191,8 @@ wunderlist앱 초기화면 같은 레이아웃을 만들어 봤습니다. 18~19�
 layout은 button view로만 구성했고 weightSum을 10으로 했고 각 view는 weight를 1로했다.  
 gravity를 적용해서 button안의 text위치를 조정했다.   
   
+* 모든 view에 대해 width, height는 필수요소이다.  
+* weight를 쓸때는 layout이 wrap_content가 아닌 match_parent를 써야한다. ex) 1평짜리공간에 tv소파침대책상등을 놓으라고하는꼴  
+  
+  
 # [Top](https://github.com/Jaram2017/Android_findpeople/wiki/Android_HAK)
