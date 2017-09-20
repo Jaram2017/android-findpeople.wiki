@@ -53,7 +53,22 @@ xml에서 id값 설정(ex- android:id="@+id/my_btn")
 한 화면 안에 여러개의 레이아웃을 쓰고 싶을 땐 레이아웃 안에 레이아웃을 지정하면 된다.  
 예시)  
 
+< Linear Layout >  
+### [orientation]  
+linear layout을 가로(horizontal)로 표현할지 세로(vertical)로 표현할지 선택해준다.  
+(default값은 horizontal이다.)  
+ex)  
+> android:orientation="vertical"  
+> android:orientation="horizontal"  
   
+### [weight(가중치)]  
+'weight'는 가중치이고 화면에서 얼마나 많은 공간을 차지할지에 대한 값을 할당한다.    
+> 한 개 view의 weight가 '1'이고 나머지 view의 가중치가 '0'이라면 weight가 '1'인 view가 화면을 전부 차지한다.  
+* default값은 '0'
+* 특정한 단위가 아닌 전체에 대한 비율의 개념으로 사용
+* 소수점 단위 사용 가능(ex- layout_weight="0.5")  
+* 가중치가 적용되는 방향(width, height)의 값이 '0dp'여야 함
+ * orientation속성에 의해 결정된 방향에 따라 width나 height값이 '0dp'로 설정되어야 정확하게 의도하는 결과가 표시됨  
   
   
   
