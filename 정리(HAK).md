@@ -20,8 +20,11 @@
   
   
 ### [미리 정의된 속성 값]  
+> width="": 가로 속성  
+> height="": 세로 속성  
+> layout에 width와 height속성은 필수 요소이다.  
 > match_parent: parent의 주어진 크기를 전부 채운다.  
-> warp_content: 내부에 있는 view만큼 크기를 맞춘다.
+> warp_content: 내부에 있는 view만큼 크기를 맞춘다.  
 ![](https://github.com/Jaram2017/Android_findpeople/blob/SungHak/image_hak/layout%EA%B3%B5%ED%86%B5.PNG?raw=true)  
   
 ### [마진과 패딩]  
@@ -46,9 +49,13 @@ xml에서 id값 설정(ex- android:id="@+id/my_btn")
 > android:text="텍스트입력"  
 > android:textSize="크기입력" 크기 예시 => 30dp  
   
-  
-  
-  
+### [다중 레이아웃]  
+한 화면 안에 여러개의 레이아웃을 쓰고 싶을 땐 레이아웃 안에 레이아웃을 지정하면 된다.  
+예시)  
+> LinearLayout  
+>   LinearLayout  
+>   /LinearLayout  
+> /LinearLayout  
   
   
   
