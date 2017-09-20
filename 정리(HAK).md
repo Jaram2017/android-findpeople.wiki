@@ -52,10 +52,10 @@ xml에서 id값 설정(ex- android:id="@+id/my_btn")
 ### [다중 레이아웃]  
 한 화면 안에 여러개의 레이아웃을 쓰고 싶을 땐 레이아웃 안에 레이아웃을 지정하면 된다.  
 예시)  
-> LinearLayout  
->     LinearLayout  
->     /LinearLayout  
-> /LinearLayout  
+>> LinearLayout  
+>>    LinearLayout  
+>>    /LinearLayout  
+>> /LinearLayout  
   
   
   
