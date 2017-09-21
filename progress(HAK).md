@@ -217,8 +217,10 @@ gravity를 적용해서 button안의 text위치를 조정했다.
 레이아웃 사이사이에 공백이 생기지 않게 하려고 우선 부모 레이아웃에 맞췄다.  
 > android:layout_alignParentleft="true"  
 > android:layout_alignParentRight="true"   
+  
 그다음 한 레이아웃을 기준으로 잡고 나머지 레이아웃을 기준으로 잡은 레이아웃 옆에 위치한다는 속성을 넣으면 크기가 자동으로 맞춰진다.  
 > android:layout_toRightOf="@id/기준레이아웃id"  
+  
 레이아웃을 맞춘 후에 하위 view크기를 match_parent로 하면 레이아웃 크기에 맞춰서 크기가 조절된다.  
   
   
