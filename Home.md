@@ -6,7 +6,8 @@
 ### 1. Frontend Progress  
 -[progress(Hak)](https://github.com/Jaram2017/Android_findpeople/wiki/Android_HAK)  
 -[Android Juwon](https://github.com/Jaram2017/Android_findpeople/wiki/Android_JUWON)  
--[Android Suji](https://github.com/Jaram2017/Android_findpeople/wiki/Android_SUJI)  
+-[Android Suji](https://github.com/Jaram2017/Android_findpeople/wiki/Android_SUJI)
+-[Android Jiwoong](https://github.com/Jaram2017/Android_findpeople/wiki/Android_JIWOONG)
   
 ### 2. Backend wiki  
 -[Backend wiki](https://github.com/jshagold/Backend-2017summer-/wiki)
