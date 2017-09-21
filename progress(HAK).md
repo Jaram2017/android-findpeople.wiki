@@ -204,6 +204,22 @@ gravity를 적용해서 button안의 text위치를 조정했다.
 >     Linearlayout
 >     /Linearlayout
 > 
-> /Linearlayout
-    
+> /Linearlayout  
+  
+# [09/21]  
+  
+19일에 만든 linearlayout으로 만들었던 화면을 relativelayout으로 똑같게 만들어 봤다. 20~21  
+  
+[화면구성]  
+![](https://raw.githubusercontent.com/Jaram2017/android-findpeople/7950142ed417b822e30a8cb01e300446e4961b0b/image_hak/homework_img/20170921_result/%EC%BA%A1%EC%B2%98.PNG)  
+아래 button부분만 linearlayout이고 나머지 레이아웃들은 모두 relativelayout이다.  
+  
+레이아웃 사이사이에 공백이 생기지 않게 하려고 우선 부모 레이아웃에 맞췄다.  
+> android:layout_alignParentleft="true"  
+> android:layout_alignParentRight="true"   
+그다음 한 레이아웃을 기준으로 잡고 나머지 레이아웃을 기준으로 잡은 레이아웃 옆에 위치한다는 속성을 넣으면 크기가 자동으로 맞춰진다.  
+> android:layout_toRightOf="@id/기준레이아웃id"  
+레이아웃을 맞춘 후에 하위 view크기를 match_parent로 하면 레이아웃 크기에 맞춰서 크기가 조절된다.  
+  
+  
 # [Top](https://github.com/Jaram2017/Android_findpeople/wiki/Android_HAK)
