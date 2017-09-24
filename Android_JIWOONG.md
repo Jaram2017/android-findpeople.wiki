@@ -11,7 +11,7 @@
 
 
 
-[09/17]
+## [09/17] ##
 이전에 학습했던
 Java 클래스와 상속에 대해서 간단하게 정리하고 복습
 ![ClassStudying](https://i.imgur.com/GO5ZBYk.png)  
