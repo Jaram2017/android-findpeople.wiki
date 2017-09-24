@@ -180,3 +180,88 @@ EditText(쉽다.), 라디오 버튼 바꿀 시 이미지 바뀌는 것 빼고는
 ![20170912-02](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20170912-02.png)
 
 [연습문제 4-2의 스크린샷]
+
+## 2017-09-25
+
+### 안드로이드: Chapter 03 - 안드로이드를 위한 Java 문법
+
+오늘은 Java도 복습할 겸 안드로이드에 필요한 Java 문법을 알아보았다.    
+기본적으로 쓰이는 Java 문법은 if문, switch문, 배열, for문, 전역변수, 클래스, 상속 등이 있고,    
+좀 더 심화된 내용으로는 예외 처리, 메소드 오버로딩, 정적(static) 구성 요소, 추상 클래스 및 추상 메소드, 메소드 오버라이딩, 다형성, 인터페이스 등이 있다.    
+여기서는 심화내용을 주로 설명하겠다.
+
+### 예외 처리
+
+예외 처리는 Java 프로그램 실행 중에 발생하는 오류를 감지해 오류가 나면 지정된 코드를 실행하게 해 주는 기능이다. 이를 이용하면 Java 프로그램을 견고하게 만들어주는데 큰 힘이 된다. 구조는 ```{.java}try {} catch(Exception e) {}``` 로, try에는 본래 실행할 코드를 넣고, catch에서의 매개 변수에는 try 내에서 발생할 만한 Exception 유형을 클래스로 한 e 객체를 적고, catch() 안에는 오류(Exception) 발생 시 수행할 코드를 적는다.    
+예시를 들면    
+```{.java}
+try {
+    System.out.println(num1 / num2);
+} catch(java.lang.ArithmeticException e) {
+    System.out.println("계산에 문제가 있습니다.");
+}
+```    
+이렇게 작성하면 된다.
+
+### 메소드 오버로딩
+
+메소드 오버로딩(Overloading)이란 클래스 내에서 메소드의 이름이 같아도 매개변수의 개수나 자료형만 다르면 여러 개의 선언이 가능한 기능이다. 예를 들면    
+```{.java}
+Car(int speed) {
+    this.speed = speed;
+}
+Car() {
+}
+```    
+과 같이 동시에 같은 이름의 메소드를 선언이 가능하다.
+
+### 정적 구성 요소
+
+정적 구성 요소, 정적 필드란 인스턴스를 생성하지 않고 클래스 자체에서 사용되는 변수나 메소드를 말한다. 정적 필드를 만들기 위해서는 변수나 메소드 앞에 static 키워드를 붙인다. 정적 메소드는 인스턴스 없이 "클래스명.메소드명()"으로 호출해서 사용할 수 있다.    
+선언은 예를 들어    
+```{.java}
+staitc int carCount = 0;
+static int currentCarCount() {
+    return carCount;
+}
+```     
+처럼 선언하면 된다.
+
+### 추상 클래스 및 추상 메소드
+
+추상(abstract) 클래스는 인스턴스화(클래스로 인스턴스를 생성하는 것)를 금지하는 클래스를 말한다. 추상 클래스로 지정하기 위해서는 간단히 클래스 앞에 키워드 abstract를 써 주면 된다.    
+추상 메소드는 메소드 본체가 없는 메소드를 만한다. 이것도 추상 클래스와 마찬가지로 메소드 앞에 abstract 키워드를 써 준다. 또한 추상 메소드를 포함하는 클래스는 추상 클래스로 지정해야 한다.    
+이렇게 추상으로 사용하는 이유는 추상 메소드로 선언해놓고 추상 클래스를 상속받은 후에, 반드시 "오버라이드"해서 사용하기 위함이다.
+
+### 다형성
+
+다형성(polymorphism)은 클래스 변수에 자신의 서브 클래스에서 생성한 인스턴스도 대입할 수 있는 것을 말한다. 클래스 변수의 다형성을 이용하면 하나의 변수에 여러 종류의 인스턴스를 대입할 수 있다.
+예를 들어 Animal이란 클래스에 Tiger와 Eagle 클래스가 선언되어있다고 가정해보자.    
+```{.java}
+Animal animal;
+
+animal = new Tiger();
+animal.move(); // 네 발로 이동함
+
+animal = new Eagle();
+animal.move(); // 날개로 이동함
+```    
+이와 같이 사용이 가능하다.
+
+### 인터페이스
+
+인터페이스(Interface)는 추상 클래스와 조금 비슷한 성격을 갖는다. 인터페이스는 class 키워드 대신에 interface 키워드를 사용해 저의하고, 내부에는 추상 메소드를 선언한다. 또한 클래스에서 인터페이스를 받아서 완성할 때 extends 키워드 대신 implements 키워드를 사용해야 한다. 그래서 인터페이스는 "상속받는다"라고 하지 않고 "구현한다"라고 한다.    
+예를 들어
+```{.java}
+interface iAnimal() {
+    abstract void eat();
+}
+
+static clas iCat implements iAnimal() {
+    @Override
+    public void eat() {
+        System.out.println("생선을 좋아한다.");
+    }
+}
+```    
+이런 식으로 사용할 수 있다.
