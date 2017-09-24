@@ -183,6 +183,13 @@ EditText(쉽다.), 라디오 버튼 바꿀 시 이미지 바뀌는 것 빼고는
 
 ## 2017-09-25
 
+### 성학이가 시킨 앱 1 제작
+
+성학이가 첫 번째로 시킨 앱을 제작했다.
+
+![20170925-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20170925-01.jpg)    
+[성학이가 시킨 앱 1의 스크린샷]
+
 ### 안드로이드: Chapter 03 - 안드로이드를 위한 Java 문법
 
 오늘은 Java도 복습할 겸 안드로이드에 필요한 Java 문법을 알아보았다.    
