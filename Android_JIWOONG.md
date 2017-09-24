@@ -23,14 +23,14 @@ JavaFx로 간단하게 시스템 구현해보기
 ![Javafx](https://i.imgur.com/ursXw5J.png)   
 ***  
 
-[09/23]  
+## [09/23] ##
 안드로이드 스튜디오 세팅하고 구현해보기.    
 ![Imgur](https://i.imgur.com/Gsh8yrm.png)
 ![Imgur](https://i.imgur.com/cRUoZQi.png)
 ![Imgur](https://i.imgur.com/nxTrtdY.png)  
   
 ***
-[09/24]  
+## [09/24] ## 
 아직 안드로이드 스튜디오에 익숙하지 않아서
 Sub quest1 이외에 구구단 프로그램을 새로 만들어보았다.  
   
