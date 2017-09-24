@@ -16,17 +16,19 @@
 Java 클래스와 상속에 대해서 간단하게 정리하고 복습
 ![ClassStudying](https://i.imgur.com/GO5ZBYk.png)  
 
-
+***
 
   
 JavaFx로 간단하게 시스템 구현해보기  
-![Javafx](https://i.imgur.com/ursXw5J.png)  
-
+![Javafx](https://i.imgur.com/ursXw5J.png)   
+***  
 
 [09/23]  
 안드로이드 스튜디오 세팅하고 구현해보기.    
 ![Imgur](https://i.imgur.com/Gsh8yrm.png)
 ![Imgur](https://i.imgur.com/cRUoZQi.png)
 ![Imgur](https://i.imgur.com/nxTrtdY.png)  
+  
+***
 [09/24]  
   
