@@ -42,4 +42,8 @@ Sub quest1 이외에 구구단 프로그램을 새로 만들어보았다.
 변수에러 이외에도 실행해보는데 작동을 안해서 검색을 한 후  
 the view is not constrained 에러를 xml 디자인에서  
 Infer Constraints를 눌러서 고쳤다.
-
+  
+![Imgur](https://i.imgur.com/iVlaRdl.png)
+![Imgur](https://i.imgur.com/tJGYtQw.png)
+에뮬레이터로 돌려보는데 프로그램이 안나와서
+다시 한번 코드를 짜보고 그럼에도 안되면 이슈에 올릴 예정
