@@ -24,7 +24,9 @@ JavaFx로 간단하게 시스템 구현해보기
 
 
 [09/23]  
-  
+안드로이드 스튜디오 세팅하고 구현해보기.    
+![Imgur](https://i.imgur.com/Gsh8yrm.png)
+![Imgur](https://i.imgur.com/cRUoZQi.png)
+![Imgur](https://i.imgur.com/nxTrtdY.png)  
 [09/24]  
   
-
