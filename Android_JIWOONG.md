@@ -31,5 +31,15 @@ JavaFx로 간단하게 시스템 구현해보기
   
 ***
 [09/24]  
- Sub Quest1 따라해보기.  
-저녁 11시 한번에 정리해서 올릴 계획
+아직 안드로이드 스튜디오에 익숙하지 않아서
+Sub quest1 이외에 구구단 프로그램을 새로 만들어보았다.  
+  
+![변수에러](https://i.imgur.com/ZvQziU2.png)
+![변수에러](https://i.imgur.com/O2HV3Uw.png)  
+자꾸 깜빡하는거지만 변수 이름을 맞추지 않은것 때매 계속 작동이 안되서 당황했다.  
+다음에는 변수 이름 설정하고 적용하는 데 신중을 가해서 하자.  
+![View에러](https://i.imgur.com/u9wKxUP.png)
+변수에러 이외에도 실행해보는데 작동을 안해서 검색을 한 후  
+the view is not constrained 에러를 xml 디자인에서  
+Infer Constraints를 눌러서 고쳤다.
+
