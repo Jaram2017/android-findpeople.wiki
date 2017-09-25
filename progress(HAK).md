@@ -232,8 +232,8 @@ ex)
 <TableLayout
     android:layout_width="match_parent"
     android:layout_height="match_parent">
-    <TableRow> <!--행-->
-        <TextView <!--열-->
+    <TableRow>
+        <TextView
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:text="AAAAAAAAA"/>
@@ -250,4 +250,14 @@ ex)
     </TableRow>
 </TableLayout>  
 
-# [Top](https://github.com/Jaram2017/Android_findpeople/wiki/Android_HAK)
+tablelayout의 column의 개수는 가장 많은 cell을 가진 tablerow의 cell개수에 맞춰진다.  
+모자란 cell 개수는 빈 공간으로 남겨진다.  
+
+[stretchColumns]
+android:stretchColumns="1,3"
+=> tablelayout에 표기. 두번째, 세번째열을 남는 공간을 모두 차지하도록 늘려서(stretch)표시한다.(숫자는 0부터시작, 전체선택은*)  
+[테두리]  
+테두리효과는 배경에 색을 넣고 margin, padding을 주어서 테두리처럼 보이게 하는 수 밖에 없다. (거지같다)  
+  
+  
+# [Top](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK))
