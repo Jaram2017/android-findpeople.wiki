@@ -224,4 +224,30 @@ gravity를 적용해서 button안의 text위치를 조정했다.
 레이아웃을 맞춘 후에 하위 view크기를 match_parent로 하면 레이아웃 크기에 맞춰서 크기가 조절된다.  
   
   
+# [09/25]  
+- TableLayout -  
+[기본형태]
+tablelayout은 기본적으로 <TableRow>를 지정해서 행을 만들고 tablerow안에 view를 추가해서 열을 만든다.  
+ex)
+<TableLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TableRow> <!--행-->
+        <TextView <!--열-->
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="AAAAAAAAA"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="BBB"/>
+    </TableRow>
+    <TableRow>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="111"/>
+    </TableRow>
+</TableLayout>  
+
 # [Top](https://github.com/Jaram2017/Android_findpeople/wiki/Android_HAK)
