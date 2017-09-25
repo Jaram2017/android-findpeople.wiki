@@ -254,10 +254,28 @@ tablelayout의 column의 개수는 가장 많은 cell을 가진 tablerow의 cell
 모자란 cell 개수는 빈 공간으로 남겨진다.  
 
 [stretchColumns]
-android:stretchColumns="1,3"
+android:stretchColumns="1,3"  
 => tablelayout에 표기. 두번째, 세번째열을 남는 공간을 모두 차지하도록 늘려서(stretch)표시한다.(숫자는 0부터시작, 전체선택은*)  
+  
 [테두리]  
 테두리효과는 배경에 색을 넣고 margin, padding을 주어서 테두리처럼 보이게 하는 수 밖에 없다. (거지같다)  
+  
+[지정한 열에 cell추가]  
+android:layout_column="4"  
+=> view에 표기. 5번째 열의 위치로 이동  
+  
+[특정한 열 감추기]  
+android:collapseColumns="1,2"  
+=> tablelayout에 표기. 숫자위치의 열을 감춘다. (stretch를 적용해도 빈공간이 생긴다.)  
+  
+[특정한 열 줄이기]  
+android:shrinkColumns="숫자"  
+=> tablelayout에 표기. 숫자위치의 열의 길이를 줄인다. content가 화면밖으로 나갈정도면 개행을 해서 줄인다는 뜻이다.(전체는 *)  
+  
+[cell너비조정]  
+가중치를 사용하면 된다. view에 사용하면 view의 가로 길이를 조정. tablerow에 사용하면 row의 세로길이를 조정할수있다. 
+  
+  
   
   
 # [Top](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK))
