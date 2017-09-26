@@ -26,3 +26,16 @@ JavaFx로 간단하게 시스템 구현해보기
 
 
 ## [09/26] ##
+
+android:layout_width = ”  “
+
+android:layout_height = ”  “
+
+: 뷰의 폭과 높이를 설정해준다. 빈 칸 안에는 세 가지의 효과가 들어갈 수 있는데,
+
+– wrap_content : 뷰 안에 들어있는 내용물의 크기에 맞게 뷰의 크기가 결정.
+
+– match_parent : 부모 컨테이너의 남아있는 모든 여유 공간을 채움.
+
+– fill_parent : 부모 컨테이너의 남아있는 모든 여유 공간을 채움.
+
