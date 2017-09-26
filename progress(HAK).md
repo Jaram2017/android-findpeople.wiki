@@ -275,7 +275,8 @@ android:shrinkColumns="숫자"
 [cell너비조정]  
 가중치를 사용하면 된다. view에 사용하면 view의 가로 길이를 조정. tablerow에 사용하면 row의 세로길이를 조정할수있다. 
   
-  
-  
+[column이동하기]  
+android:layout_column="숫자"  
+=> view에 표기. 지정되어있지 않은 열(빈 공간)로 이동하는건 문제가있다.  
   
 # [Top](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK))
