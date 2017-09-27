@@ -10,4 +10,8 @@
 -[Android Jiwoong](https://github.com/Jaram2017/Android_findpeople/wiki/Android_JIWOONG)
   
 ### 2. Backend wiki  
--[Backend wiki](https://github.com/jshagold/Backend-2017summer-/wiki)
+-[Backend wiki](https://github.com/jshagold/Backend-2017summer-/wiki)  
+  
+## [Sub Quest]
+* [Sub quest 1](https://github.com/Jaram2017/android-findpeople/issues/5) 17/09/21  
+* [Sub quest 2](https://github.com/Jaram2017/android-findpeople/issues/13) 17/09/27
