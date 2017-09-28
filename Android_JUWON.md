@@ -13,7 +13,6 @@
 
 [XML 파일 예시]
 
-
 XML의 구조는 선언부, 데이터(+ 요소, 속성), 주석으로 되어 있다.
 
 1. XML 선언부
@@ -202,10 +201,10 @@ ListView를 만들기 위한 과정을 간략히 써 보면
 
 이렇게 하면 ListView 생성을 할 수 있다.
 
-
+![20170928-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20170928-01.png)    
 [ListView에 대한 xml 코드] 
 
-
+![20170928-02](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20170928-02.png)    
 [ListView에 대한 java코드]
 
 ![20170925-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20170925-01.jpg)    
@@ -281,6 +280,7 @@ animal.move(); // 날개로 이동함
 인터페이스(Interface)는 추상 클래스와 조금 비슷한 성격을 갖는다. 인터페이스는 class 키워드 대신에 interface 키워드를 사용해 저의하고, 내부에는 추상 메소드를 선언한다. 또한 클래스에서 인터페이스를 받아서 완성할 때 extends 키워드 대신 implements 키워드를 사용해야 한다. 그래서 인터페이스는 "상속받는다"라고 하지 않고 "구현한다"라고 한다.    
 예를 들어
 ```{.java}
+
 interface iAnimal() {
     abstract void eat();
 }
