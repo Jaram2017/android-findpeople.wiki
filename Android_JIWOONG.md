@@ -88,3 +88,7 @@ RelativeLayout은 위젯과 부모와의 위치관계 또는 위젯끼리의 관
 | layout_centerHorizontal                   | true이면 부모의 수평 중앙에 배치한다.                                           |
 | layout_centerVertical                     | true이면 부모의 수직 중앙에 배치한다.                                           |
 | layout_centerInParent                     | true이면 부모의 수평, 수직 중앙에 배치한다.                                     |
+
+
+## [09/28] ##  
+https://github.com/Jaram2017/android-findpeople/commit/5399f37c74e7a2f8ff6d7884688a6045ae9e5213
