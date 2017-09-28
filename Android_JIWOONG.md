@@ -98,15 +98,18 @@ baselineAlign 속성과 background(색상) 속성을 적용해보았다.
 background속성의 경우 색을 여러가지로 해보았고 상당히 다양한 색을 맞춰볼 수 있다는 것을 알 수 있었다.  
 baselineAlign 속성의 경우에는 높이가 다른 차일드 뷰를 수평으로 나란히 배치할 때  
 아래쪽 면을 가지런히 정렬할 것인가 아닌가를 지정한다.  
-***
 orientation이 vertical일 때는 확인하기가 어려웠고, horizontal로 할 때 속성이 두드러지게 보인다.  
+***  
+  
+![False](https://i.imgur.com/UM9YsGm.png)
 baselineAlign 값을 false로 주었을 때의 모습이다.  
 보시다시피 중구난방이다.  
-![False](https://i.imgur.com/UM9YsGm.png)
+
   
-baselineAlign 값을 true로 주었을 때의 모습이다.
-false일때와는 달리 좀 더 정돈된 모습을 보여준다.
 ![True](https://i.imgur.com/1ydJ2kE.png)
+baselineAlign 값을 true로 주었을 때의 모습이다.  
+false일때와는 달리 좀 더 정돈된 모습을 보여준다.  
+
   
 다음 주소는 내가 연습한 코드의 예시이다.  
 https://github.com/Jaram2017/android-findpeople/commit/d0e1c5e04c06d219490e496cade69fd1bc807959
