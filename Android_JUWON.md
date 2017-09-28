@@ -203,6 +203,7 @@ ListView를 만들기 위한 과정을 간략히 써 보면
 
 [ListView에 대한 xml 코드] 
 
+
 [ListView에 대한 java코드]
 
 ![20170925-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20170925-01.jpg)    
