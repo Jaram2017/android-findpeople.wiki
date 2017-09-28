@@ -50,3 +50,26 @@ android:layout_height = ”  “
 | in       | 인치             | 1인치로 된 물리적 길이                                                 |
 | mm       | 밀리미터         | 1밀리미터로 된 물리적 길이                                             |
 | em       | 텍스트 크기      | 글꼴과 상관없이 동일한 텍스트 크기 표시                                |
+
+
+
+## [09/27] ##  
+| 속성                                      | 설명                                                                            |
+|-------------------------------------------|---------------------------------------------------------------------------------|
+| layout_above                              | ~의 위에 배치한다.                                                              |
+| layout_below                              | ~의 아래에 배치한다.                                                            |
+| layout_toLeftOf                           | ~의 왼쪽에 배치한다.                                                            |
+| layout_toRightOf                          | ~의 오른쪽에 배치한다.                                                          |
+| layout_alignLeft                          | ~와 왼쪽 변을 맞춘다.                                                           |
+| layout_alignTop                           | ~와 위쪽 변을 맞춘다.                                                           |
+| layout_alignRight                         | ~와 오른쪽 변을 맞춘다                                                          |
+| layout_alignBottom                        | ~와 아래쪽 변을 맞춘다.                                                         |
+| layout_alignParentLeft                    | true이면 부모와 왼쪽 변을 맞춘다.                                               |
+| layout_alignParentRight                   | true이면 부모와 위쪽 변을 맞춘다.                                               |
+| layout_alignParentTop                     | true이면 부모와 위쪽 변을 맞춘다.                                               |
+| layout_alignParentBottom                  | true이면 부모와 아래쪽 변을 맞춘다.                                             |
+| layout_alignBaseline                      | ~와 베이스라인을 맞춘다.                                                        |
+| layout_alignWithParentIfMissing           | layout_toLeftOf 등의 속성에 대해 앵커가 발견되지 않으면 부모를 앵커로 사용한다. |
+| layout_centerHorizontal                   | true이면 부모의 수평 중앙에 배치한다.                                           |
+| layout_centerVertical                     | true이면 부모의 수직 중앙에 배치한다.                                           |
+| layout_centerInParent                     | true이면 부모의 수평, 수직 중앙에 배치한다.                                     |
