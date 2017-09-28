@@ -207,7 +207,7 @@ ListView를 만들기 위한 과정을 간략히 써 보면
 ![20170928-02](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20170928-02.png)    
 [ListView에 대한 java코드]
 
-![20170925-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20170925-01.jpg)    
+   
 [성학이가 시킨 앱 1의 스크린샷]
 
 ### 안드로이드: Chapter 03 - 안드로이드를 위한 Java 문법
