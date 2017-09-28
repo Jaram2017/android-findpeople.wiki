@@ -92,15 +92,21 @@ RelativeLayout은 위젯과 부모와의 위치관계 또는 위젯끼리의 관
 
 ## [09/28] ##  
 LinearLayout에 관하여 좀 더 응용해서 알아보았다.  
-baselineAlign 속성과 background(색상) 속성을 적용해보았다.
+baselineAlign 속성과 background(색상) 속성을 적용해보았다.  
+![Vertical](https://i.imgur.com/izSiTNB.png)
   
 background속성의 경우 색을 여러가지로 해보았고 상당히 다양한 색을 맞춰볼 수 있다는 것을 알 수 있었다.  
 baselineAlign 속성의 경우에는 높이가 다른 차일드 뷰를 수평으로 나란히 배치할 때  
 아래쪽 면을 가지런히 정렬할 것인가 아닌가를 지정한다.  
+***
 orientation이 vertical일 때는 확인하기가 어려웠고, horizontal로 할 때 속성이 두드러지게 보인다.  
-
-
-
-
-https://github.com/Jaram2017/android-findpeople/commit/5399f37c74e7a2f8ff6d7884688a6045ae9e5213  
-
+baselineAlign 값을 false로 주었을 때의 모습이다.  
+보시다시피 중구난방이다.  
+![False](https://i.imgur.com/UM9YsGm.png)
+  
+baselineAlign 값을 true로 주었을 때의 모습이다.
+false일때와는 달리 좀 더 정돈된 모습을 보여준다.
+![True](https://i.imgur.com/1ydJ2kE.png)
+  
+다음 주소는 내가 연습한 코드의 예시이다.  
+https://github.com/Jaram2017/android-findpeople/commit/d0e1c5e04c06d219490e496cade69fd1bc807959
