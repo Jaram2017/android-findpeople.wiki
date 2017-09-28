@@ -293,3 +293,18 @@ static clas iCat implements iAnimal() {
 }
 ```    
 이런 식으로 사용할 수 있다.
+
+## 2017-09-29
+
+### 성학이가 시킨 앱 2 제작
+
+성학이가 두 번째로 시킨 앱을 제작했다.    
+이번 앱은 LinearLayout을 많이 사용한다. 레이아웃 배치 상 세로 방향으로 배치할 곳과 가로 방향으로 배치할 곳이 섞여 있어 그럴 수밖에 없으며 LinearLayout 안에 LinearLayout, 또 그 안에 LinearLayout을 넣어서 배치를 했다.    
+여기서 중요한 것은 왼쪽과 오른쪽, 위와 아래의 배치 비율인데, 이를 조정하기 편한 방법이 있다.    
+먼저 안에 들어갈 요소를 넣은 다음 너비/높이를 같게 만든다. (wrap_content나 적절한 너비/높이로 부모 영역을 다 채울 수 없으면 너비/높이를 0px나 match_parent 둘중 하나로 통일해서 설정한다.) 그 다음, 요소의 weight 값을 조정한다. 예를 들어 android:layout_weight="1" 이런 식으로 속성값을 추가한다. 값으로는 숫자가 들어가는데 각 요소의 weight 숫자값을 비교하여 비율을 정한다. 숫자가 작을수록 더 큰 비율을 차지할 수 있다. 물론 weight 값을 비교했는데 같은 값이라면 서로 같은 비율을 차지하게 된다.    
+이 앱에서는 먼저 위와 아래의 LinearLayout 간에 weight를 조절했고 두 번째로 윗 LinearLayout의 왼쪽과 오른쪽 LinearLayout 간에 weight를 조절했다. 마지막으로 아래의 LinearLayout에 있는 Button 3개도 서로 같은 크기여야 할 필요가 있어서 weight를 조절했다(같은 값으로).    
+왼쪽 LinearLayout은 저번 앱에선는 ListView였지만 이번에는 버튼으로 구성했다. 왼쪽 LinearLayout의 배경은 안드로이드 스튜디오에서 미리 준 색상 중 하나인 colorAccent로 설정했다. 왼쪽 LinearLayout의 버튼에는 저번에 FourButton앱의 colors.xml을 가져와 White로 설정했다. 오른쪽 LinearLayout의 버튼의 색상은 Gray, 아래 LinearLayout의 버튼의 색상은 없다.    
+더 자세한 것은 코드를 보면 된다.
+
+
+[성학이가 시킨 앱 2의 스크린샷]
