@@ -101,12 +101,12 @@ baselineAlign 속성의 경우에는 높이가 다른 차일드 뷰를 수평으
 orientation이 vertical일 때는 확인하기가 어려웠고, horizontal로 할 때 속성이 두드러지게 보인다.  
 ***  
   
-![False](https://i.imgur.com/UM9YsGm.png)
+![False](https://i.imgur.com/UM9YsGm.png)  
 baselineAlign 값을 false로 주었을 때의 모습이다.  
 보시다시피 중구난방이다.  
 
   
-![True](https://i.imgur.com/1ydJ2kE.png)
+![True](https://i.imgur.com/1ydJ2kE.png)  
 baselineAlign 값을 true로 주었을 때의 모습이다.  
 false일때와는 달리 좀 더 정돈된 모습을 보여준다.  
 
