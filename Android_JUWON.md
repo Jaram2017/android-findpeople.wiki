@@ -185,7 +185,25 @@ EditText(쉽다.), 라디오 버튼 바꿀 시 이미지 바뀌는 것 빼고는
 
 ### 성학이가 시킨 앱 1 제작
 
-성학이가 첫 번째로 시킨 앱을 제작했다.
+성학이가 첫 번째로 시킨 앱을 제작했다.    
+앱은 원래 버튼으로 만들어진 것이지만 내가 만들때는 ListView인줄 알고 그것으로 제작했다.    
+이참에 여기서 ListView로 만드는 방법과 이 앱을 만들면서 내가 격은 문제에 대하여 설명하겠다.
+
+#### ListView
+ListView는 말 그대로 목록을 보여주는 요소로, 예를 들어 주소록에 있는 사람들을 둘러보거나 내가 보는 이메일들을 둘러보거나 할 때 쓰인다. 여기서 하나 특이한 것이 있는데 여태 제작했던 Button, EditText 등과 다르게 완전히 xml로 레이아웃 구성을 못한다. 무슨 뜻이냐면 xml로는 ListView가 그 리스트 안에 있는 Item을 만들 수 없다. 그러니까 xml로는 ListView의 틀만 만들 수 있다는 것이다. ListView를 완전히 만들기 위해선 java에서 ListView에 들어갈 아이템에 대한 배열이 필요하다.
+
+ListView를 만들기 위한 과정을 간략히 써 보면    
+1. xml로 ListView의 틀(위치, 크기 등)을 구성한다.
+2. java로 넘어가서 ListView와 아이템 배열인 ArrayAdapter를 새로 선언한다.
+3. ListView 객체에는 xml의 ListView와 연결시키고 ListView.setAdapter()로 아이템 배열을 연결시킨다.
+4. ArrayAdapter에서 ArrayAdapter.add()를 사용하여 아이템을 만든다. (3번과 4번은 바꿔도 된다.)
+
+이렇게 하면 ListView 생성을 할 수 있다.
+
+
+[ListView에 대한 xml 코드] 
+
+[ListView에 대한 java코드]
 
 ![20170925-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20170925-01.jpg)    
 [성학이가 시킨 앱 1의 스크린샷]
