@@ -262,7 +262,7 @@ android:stretchColumns="1,3"
   
 [지정한 열에 cell추가]  
 android:layout_column="4"  
-=> view에 표기. 5번째 열의 위치로 이동  
+=> view에 표기. 5번째 열의 위치로 이동(예시)  
   
 [특정한 열 감추기]  
 android:collapseColumns="1,2"  
@@ -278,5 +278,38 @@ android:shrinkColumns="숫자"
 [column이동하기]  
 android:layout_column="숫자"  
 => view에 표기. 지정되어있지 않은 열(빈 공간)로 이동하는건 문제가있다.  
+  
+<< TableLayout은 GridLayout에 비해 쓰이지 않는다. >>  
+  
+# [09/28]  
+- Grid Layout -  
+[orientation]  
+Linearlayout에서 쓸때와 같다.  
+  
+[weight]  
+Linearlayout에서 쓸때와 같다.  
+  
+[columnCount, rowCount]  
+android:columnCount="숫자", android:rowCount="숫자"  
+=> gridlayout에 표기. 최대 열, 행의 개수 지정.  
+orientation이 horizontal일 때는 columCount, vertical일 때는 rowCount만 적용된다.  
+  
+[cell좌표]  
+android:layout_row="숫자" android:layout_column="숫자"  
+=> 숫자입력은 행렬과 같다([0,1]이런식). 입력한 좌표에 이미 다른view가 있다면 그 view를 덮어씌워버린다.(좋지않음)
+좌표가 겹치면 화면이 이상해진다;  
+  
+[layout_gravity]  
+android:layout_gravity="속성" 속성(top,bottom,left,등등)  
+=> 속성의 위치로 정렬을 해준다.  
+* 속성에 fill을 쓰면남은 칸들을 전부 채운다.  
+  
+[rowSpan, columnSpan]  
+android:layout_rowSpan="숫자", android:layout_columnSpan="숫자"  
+=> 숫자만큼의 칸의 공간은 차지하지만 view의 크기를 조정해주지않으면 빈공간으로 보인다.  
+![](https://github.com/Jaram2017/android-findpeople/blob/SungHak/image_hak/layout/Gridlayout/rowspan,columnspan.PNG?raw=true)  
+![](https://github.com/Jaram2017/android-findpeople/blob/SungHak/image_hak/layout/Gridlayout/rowspan,columnspan2.PNG?raw=true)  
+  
+  
   
 # [Top](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK))
