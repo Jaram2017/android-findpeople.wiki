@@ -1,5 +1,4 @@
-
-c89ff7ea309cfe26871483635d5686ef53955aef
+[commit](c89ff7ea309cfe26871483635d5686ef53955aef)
 ## 조언
 ***
 
