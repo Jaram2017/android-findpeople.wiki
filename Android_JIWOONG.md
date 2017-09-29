@@ -112,12 +112,23 @@ false일때와는 달리 좀 더 정돈된 모습을 보여준다.
 
   
 다음 주소는 내가 연습한 코드의 예시이다.  
-https://github.com/Jaram2017/android-findpeople/commit/d0e1c5e04c06d219490e496cade69fd1bc807959  
+[코드예시](https://github.com/Jaram2017/android-findpeople/commit/d0e1c5e04c06d219490e496cade69fd1bc807959) 
   
   
   
 ***  
 ## [09/29] ##  
   
-Relative Layout에 관하여 간단하게 연습을 해보았다.
-https://github.com/Jaram2017/android-findpeople/commit/8d2872b9635faebed8bfa2cbe4fde2f440d22f72
+RelativeLayout은 내부의 뷰를 중첩된 형태로 구성이 가능하며 부모뷰 또는 같은 자식뷰들의 영역에 대해 상대적인 위치를 지정할 수 있다.
+예를 들면 부모뷰를 기준으로 가운데 정렬을 하거나 하단/상단, 오른쪽/왼쪽으로 정렬 할 수 있다. 또한 자식뷰를 기준으로 왼쪽,오른쪽,상단,하단으로 정렬 할 수 있다.  
+  
+  
+Relative Layout에 관하여 간단하게 연습을 해보았다.  
+[코드예시](https://github.com/Jaram2017/android-findpeople/commit/8d2872b9635faebed8bfa2cbe4fde2f440d22f72)  
+부모뷰를 기준으로 정렬하는 예제이다. 부모뷰인 RelativeLayout은 화면에 꽉 차도록 크기가 지정되었으며, 5개의 버튼은 각각의 정렬될 속성의 값을 주어 정렬 시켰다.  
+  
+![Imgur](https://i.imgur.com/WFVsrTq.png)  
+이름을 한글로 놓으니 맥북의 안드로이드 스튜디오에서는 표시가 되지 않았다.  
+다음부터 맥북 안드로이드 스튜디오에서 텍스트 네임을 넣을 때는 영어로 넣어야겠다.  
+![Imgur](https://i.imgur.com/K1N3FLg.png)
+위의 코드 예시에서 이름을 영어로 바꾼 내용이다.
