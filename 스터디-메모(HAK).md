@@ -1,5 +1,5 @@
 
-<jshagold@c89ff7ea309cfe26871483635d5686ef53955aef>
+<c89ff7ea309cfe26871483635d5686ef53955aef>
 ## 조언
 ***
 
