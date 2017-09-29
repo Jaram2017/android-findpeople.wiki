@@ -119,3 +119,5 @@ https://github.com/Jaram2017/android-findpeople/commit/d0e1c5e04c06d219490e496ca
 ***  
 ## [09/29] ##  
   
+Relative Layout에 관하여 간단하게 연습을 해보았다.
+https://github.com/Jaram2017/android-findpeople/commit/8d2872b9635faebed8bfa2cbe4fde2f440d22f72
