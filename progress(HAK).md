@@ -311,5 +311,17 @@ android:layout_rowSpan="숫자", android:layout_columnSpan="숫자"
 ![](https://github.com/Jaram2017/android-findpeople/blob/SungHak/image_hak/layout/Gridlayout/rowspan,columnspan2.PNG?raw=true)  
   
   
+# [09/29]  
+- scroll view -  
+< scroll view는 한개의 뷰나 레이아웃만 포함할수있다. >  
+< scroll view가 스크롤을 하는거라 화면크기가 정해져 있지 않다. 그래서 하위view가 match_parent를 써도 인식을 못한다. >  
+  
+[좌우스크롤]  
+=> HorizontalScrollView를 사용해야한다.  
+[상하스크롤]  
+=> ScrollView를 사용해야한다.  
+  
+< 상하좌우스크롤을 사용하고싶으면 horizontalscrollview와 scrollview를 중첩해서 사용해야한다. >    
+  
   
 # [Top](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK))
