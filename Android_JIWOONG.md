@@ -112,4 +112,10 @@ false일때와는 달리 좀 더 정돈된 모습을 보여준다.
 
   
 다음 주소는 내가 연습한 코드의 예시이다.  
-https://github.com/Jaram2017/android-findpeople/commit/d0e1c5e04c06d219490e496cade69fd1bc807959
+https://github.com/Jaram2017/android-findpeople/commit/d0e1c5e04c06d219490e496cade69fd1bc807959  
+  
+  
+  
+  
+## [09/29] ##  
+  
