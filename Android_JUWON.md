@@ -98,7 +98,7 @@ Chapter 02에 적혀 있는 내용대로 앱을 간단히 생성해보았다.
 
 [BaseApp 프로젝트의 activity_main.xml 일부. Button 컴포넌트에 대한 사진이다.]
 
-컴포넌트의 ID를 지정하는 방법은 android:id="@+id/지정ID"이다. @은 리소스에서 참조하라는 의미이며 @+는 리소스에 추가하라는 의미이다. 그러므로 android:id="@+id/지정ID" 를 해석해보면 android 네임스페이스의 id 속성은 id라는 리소스에서 참조하되 뒤에 적힌 지정ID를 id 리소스에 추가하라는 뜻이 된다.
+컴포넌트의 ID를 지정하는 방법은 `android:id="@+id/지정ID"`이다. @은 리소스에서 참조하라는 의미이며 @+는 리소스에 추가하라는 의미이다. 그러므로 android:id="@+id/지정ID" 를 해석해보면 android 네임스페이스의 id 속성은 id라는 리소스에서 참조하되 뒤에 적힌 지정ID를 id 리소스에 추가하라는 뜻이 된다.
 
 다른 문구로 android:text="@string/strBtn1" 도 있는데 이를 해석해보면 android 네임스페이스의 text 속성은 string이라는 리소스의 strBtn1 요소를 참조한다는 뜻이다. 이 경우 +가 없으니 존재하는 요소를 참조해야 하는데 만일 string 리소스에 strBtn1 요소가 없다면 오류가 발생한다. 다음과 같이 string 리소스(res/values/strings.xml)에 다음과 같은 데이터가 있어야 오류가 나지 않는다.
 
@@ -110,7 +110,7 @@ Chapter 02에 적혀 있는 내용대로 앱을 간단히 생성해보았다.
 
 컴포넌트를 사용하기 위해서는 Java 코드에서 수정을 해야 하는데 Java 코드에서 접근하기 위해서 컴포넌트에 대한 멤버변수를 하나 만든다. 그 다음 그 변수에 findViewById() 메서드를 사용하여 xml 파일과 변수를 연결시킨다. 단순히 findViewById()만 쓰면 자료형이 다르기 때문에 해당 컴포넌트 자료형으로 형변환을 해 주어야 한다.
 
-![20170910-03](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170910-03.PNG)
+![20170910-03](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images20170910-03.PNG)
 
 [BaseApp 프로젝트의 MainActivity.java]
 
@@ -319,3 +319,24 @@ static clas iCat implements iAnimal() {
 
 ![20170929-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20170929-01.jpg)    
 [성학이가 시킨 앱 2의 스크린샷]
+
+## 2017-10-01
+
+### 안드로이드: Chapter 04- 기본 위젯 익히기
+
+이 챕터에서는 뷰가 무엇인지, 기본적으로 위젯을 어떻게 다뤄야 할지 배우게 된다.
+
+#### 용어 정리
+저번에 Button, EditText 같은 것을 "컴포넌트" 등으로 일관성 없게 적은 적이 있다. 여기서는 정확한 용어가 무엇인지 알려주니 일단 용어정리부터 하자.
+* 위젯: Button, TextView 등의 눈에 보이는 요소
+* 레이아웃: LinearLayout, RelativeLayout 등의 위젯을 담는 틀
+* 뷰 컨테이너: ListView, GridView 등의 레이아웃이라고 부르지는 않지만 다른 뷰를 포함하는 것
+
+앞으로는 이런 설명을 할 때 이 용어를 사용하도록 하겠다.
+
+#### id 속성
+id 속성에 대해서는 일단 [2017-09-10](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-09-10) 에 나와있으니 읽어보면 된다. Button, RadioButton, Checkbox 등의 위젯은 일반적으로 클릭 혹은 터치했을 때 어떤 동작을 하기 위한 것이므로 id를 지정해준다. 하지만 클릭이나 터치를 해도 아무 동작이 필요 없는 글자(TextView)나 배경 이미지(ImageView) 등은 굳이 id속성을 지정할 필요는 없다(때에 따라 필요할 순 있겠지만...).
+
+### 속성 소개
+각종 위젯(xml의 요소)에 사용하는 속성들에 대해 정확히 설명하도록 하겠다. 앞서 자주 사용한 layout_width, background 등등 익숙한 용어들이 나온다.
+* layout_width, layout_height
