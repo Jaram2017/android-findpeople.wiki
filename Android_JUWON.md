@@ -110,7 +110,7 @@ Chapter 02에 적혀 있는 내용대로 앱을 간단히 생성해보았다.
 
 컴포넌트를 사용하기 위해서는 Java 코드에서 수정을 해야 하는데 Java 코드에서 접근하기 위해서 컴포넌트에 대한 멤버변수를 하나 만든다. 그 다음 그 변수에 findViewById() 메서드를 사용하여 xml 파일과 변수를 연결시킨다. 단순히 findViewById()만 쓰면 자료형이 다르기 때문에 해당 컴포넌트 자료형으로 형변환을 해 주어야 한다.
 
-![20170910-03](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images20170910-03.PNG)
+![20170910-03](https://raw.githubusercontent.com/Jaram2017/android-findpeople/JuWon/Wiki_Images/20170910-03.PNG)
 
 [BaseApp 프로젝트의 MainActivity.java]
 
@@ -128,7 +128,7 @@ Chapter 02에 적혀 있는 내용대로 앱을 간단히 생성해보았다.
 
 이 때, 작동하는 코드는 Toast.makeText() 인데 이는 화면에서 잠깐 나타나는 메시지를 나오게 해주는 메서드이다. 이 코드가 작동되면 이러한 화면이 나온다.
 
-![20170910-05](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170910-05.png)
+![20170910-05](https://raw.githubusercontent.com/Jaram2017/android-findpeople/JuWon/Wiki_Images/20170910-05.PNG)
 
 [실제 안드로이드 앱 상에서 나타나는 토스트 메시지]
 
