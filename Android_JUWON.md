@@ -338,6 +338,45 @@ static clas iCat implements iAnimal() {
 #### id 속성
 id 속성에 대해서는 일단 [2017-09-10](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-09-10) 에 나와있으니 읽어보면 된다. Button, RadioButton, Checkbox 등의 위젯은 일반적으로 클릭 혹은 터치했을 때 어떤 동작을 하기 위한 것이므로 id를 지정해준다. 하지만 클릭이나 터치를 해도 아무 동작이 필요 없는 글자(TextView)나 배경 이미지(ImageView) 등은 굳이 id속성을 지정할 필요는 없다(때에 따라 필요할 순 있겠지만...).
 
-### 속성 소개
+#### 속성 소개
 각종 위젯(xml의 요소)에 사용하는 속성들에 대해 정확히 설명하도록 하겠다. 앞서 자주 사용한 layout_width, background 등등 익숙한 용어들이 나온다.
-* layout_width, layout_height
+* layout_width, layout_height: 각각 위젯의 폭(width)과 높이(height)를 나타낸다. 대체적으로 match_parent와 wrap_content를 쓰나 직접 길이를 지정할 수 있다. 단위는 픽셀(px), 인치(in), 밀리미터(mm), 포인트(pt), 해상도 비(dp), 밀도에 독립적인 화소(dip), 선호하는 폰트 크기에 기초한 스케일된 픽셀(sp)를 쓸 수 있다.
+  * match_parant: 자신의 부모(대개는 레이아웃)에 폭이나 높이를 맞춘다. fill_parent(Android 2.1 이하)와 같은 의미이다.
+  * wrap_content: 자신의 폭이나 높이를 자신 안의 글자가 꼭 들어갈 정도로만 설정한다.
+* background: 위젯의 색상을 설정한다. 주로 16진수형(#RRGGBB)으로 지정한다. 이전 예제에서처럼 colors.xml에서 색상값을 저장해두고 사용할 수 있다.
+* padding: 레이아웃/위젯의 경계선으로부터 레이아웃/위젯 안의 요소(위젯 또는 글자)가 떨어지도록 설정할 수 있다. 상위 레이아웃/위젯에 속성을 부여하며 치수는 직접 지정해야 하고 단위는 layout_width에서처럼 사용할 수 있다. 예를 들어 이렇게 사용한다.
+```{.xml}
+<LinearLayout
+    ......
+    android:padding="30dp">
+    <TextView ...... />
+    <EditText ...... />
+</LinearLayout>
+```
+이 예는 레이아웃에서 안의 위젯들을 떨어뜨리는 예이지만 padding을 이용해서 위젯에서 안의 글자들을 떨어뜨리는 것도 만들 수 있다.
+* layout_margin: 위젯과 위젯 사이에 여유를 둘 때 사용한다. padding과 비슷하지만 layout_margin은 자신과 부모 레이아웃이나 위젯과의 간격이나 주위의 다른 위젯과의 간격을 지정한다. 그래서 layout_margin은 각 위젯의 속성으로 지정한다. 예를 들어 이렇게 사용한다.
+```{.xml}
+<LinearLayout
+    ......>
+    <TextView 
+        ......
+        android:layout_margin="20dp" />
+    <EditText 
+        ...... 
+        android:layout_margin="20dp" />
+</LinearLayout>
+```
+* visibility: 위젯을 보일 것인지 아닌지 여부를 결정한다. 세 가지 값을 사용할 수 있다. 
+  * visible: 기본값으로 보이는 상태를 의미한다.
+  * invisible: 안 보이는 상태를 의미한다. 하지만 안 보일 뿐이지 자리는 차지하고 있다.
+  * gone: 안 보이는 상태를 의미한다. 그리고 자신의 자리까지 다른 위젯에 내어준다. (완전히 사라지는 꼴)
+* enabled: 위젯의 동작 여부를 결정한다. true/false값으로 결정한다. false로 지정 시 화면에는 사용할 수 없는 듯한 색으로 변한다.
+* clickable: 클릭이나 터치의 동작 여부를 결정한다. true/false값으로 결정한다. false로 지정 시 화면에는 정상적으로 나타나지만 클릭이 되지 않는다.
+* rotation: 위젯을 회전시켜서 출력한다. 값은 각도로 지정한다. 단위는 없으며 숫자로만 사용하고 도(degree)로 인식한다. 방향은 시계방향이다.
+
+이것을 활용하여 직접 풀어보기 4-2(Example4-2)를 제작해보았다.    
+문제는 버튼, 텍스트뷰, 에디트텍스트, 버튼을 차례로 지정하고 앞에서 배운 다양한 속성을 지정해보는 문제이다.    
+나는 책에 나와있는 문제의 결과화면과 다르게 버튼과 에디트텍스트에 회전 속성을 부여해 보기로 했다.
+
+![20171001-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20171001-01.jpg)
+[Example4-2의 스크린샷]
