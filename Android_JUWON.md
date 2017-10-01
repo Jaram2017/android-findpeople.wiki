@@ -10,6 +10,7 @@
 06. [2017-09-12](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-09-12)
 07. [2017-09-25](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-09-25)
 08. [2017-09-29](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-09-29)
+09. [2017-10-01](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-10-01)
 
 ## 공부 책
 1. XML : XML 프로그래밍: 체계적으로 배우는 XML 원리와 응용, 한빛아카데미 (ISBN: 979-11-5664-181-0)
