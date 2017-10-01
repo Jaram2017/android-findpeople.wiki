@@ -378,5 +378,5 @@ id 속성에 대해서는 일단 [2017-09-10](https://github.com/Jaram2017/andro
 문제는 버튼, 텍스트뷰, 에디트텍스트, 버튼을 차례로 지정하고 앞에서 배운 다양한 속성을 지정해보는 문제이다.    
 나는 책에 나와있는 문제의 결과화면과 다르게 버튼과 에디트텍스트에 회전 속성을 부여해 보기로 했다.
 
-![20171001-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20171001-01.jpg)
+![20171001-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20171001-01.jpg)    
 [Example4-2의 스크린샷]
