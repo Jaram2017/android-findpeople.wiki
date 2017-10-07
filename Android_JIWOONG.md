@@ -197,4 +197,132 @@ public class StudentExample {
         System.out.println("s2 변수가 또 다른 Student 객체를 참조합니다.");
     }
 }
+```
+ 
+***
+## [10/01]
+추가적으로 Class에 대해서 공부한 내용을 서술한다.    
+## 생성자
+생성자(Constructor)는 new 연산자와 같이 사용되어 클래스로부터 객체를 생성할 때 호출되어 객체의 초기화를 담당한다.  
+객체 초기화란 필드를 초기화하거나, 메소드를 호출해서 객체를 사용할 준비를 하는 것을 말한다. 생성자를 실행시키지 않고는 클래스로부터 객체를 만들 수 없다. new 연산자에 의해 생성자가 성공적으로 실행되면 힙(heap) 영역에 객체가 생성되고 객체의 주소가 리턴된다. 리턴된 객체의 주소는 클래스 타입 변수에 저장되어 객체에 접근할 때 이용된다. 만약 생성자가 성공적으로 실행되지 않고 예외(에러)가 발생했다면 객체는 생성되지 않는다.  
+
+### 생성자 오버로딩(Overloading)
+외부에서 제공되는 다양한 데이터들을 이용해서 객체를 초기화하려면 생성자도 다양화될 필요가 있다. 예를 들어 Car 객체를 생성할 때 외부에서 제공되는 데이터가 없다면 기본 생성자로 Car 객체를 생성해야 하고, 외부에서 model 데이터가 제공되거나 model과 color가 제공될 경우에도 Car 객체를 생성할 수 있어야 한다. 생성자가 하나뿐이라면 이러한 요구 조건을 수용할 수 없다. 그래서 자바는 다양한 방법으로 객체를 생성할 수 있도록 생성자(Overloading)을 제공한다. 생성자 오버로딩이란 매개 변수를 달리하는 생성자를 여러 개 선언하는 것을 말한다.  
+  
+  
+### [Car.java] 생성자의 오버로딩 
+```{.java}
+public class Car {
+	//필드 
+	String company = "벤츠자동차";
+	String model;
+	String color;
+	int maxSpeed;
+	
+	//생성자
+	Car(){
+	}
+	
+	Car(String model){
+		this.model = model;
+	}
+	
+	Car(String model, String color){
+		this.model = model;
+		this.color = color;
+	}
+	
+	Car(String model, String color, int maxSpeed){
+		this.model = model;
+		this.color = color;
+		this.maxSpeed = maxSpeed;
+	}
+}
 ```  
+  
+### [CarExample.java] 객체 생성 시 생성자 선택
+```{.java}
+public class CarExample {
+	public static void main(String[] args) {
+		Car car1 = new Car();
+		System.out.println("car1.company : " + car1.company);
+		System.out.println();
+		
+		Car car2 = new Car("자가용");
+		System.out.println("car2.company : " + car2.company);
+		System.out.println("car2.model : " + car2.model);
+		System.out.println();
+		
+		Car car3 = new Car("자가용","빨강");
+		System.out.println("car3.company : " + car3.company);
+		System.out.println("car3.model : " + car3.model);
+		System.out.println("car3.color : " + car3.color);
+		System.out.println();
+		
+		Car car4 = new Car("자가용","검정", 300);
+		System.out.println("car4.company : " + car4.company);
+		System.out.println("car4.model : " + car4.model);
+		System.out.println("car4.color : " + car4.color);
+		System.out.println("car4.maxSpeed : " + car4.maxSpeed);
+		System.out.println();
+		
+	}
+}
+
+```  
+
+```{.java}
+public class CarExample {
+	public static void main(String[] args) {
+		Car car1 = new Car();
+		System.out.println("car1.company : " + car1.company);
+		System.out.println();
+		
+		Car car2 = new Car("자가용");
+		System.out.println("car2.company : " + car2.company);
+		System.out.println("car2.model : " + car2.model);
+		System.out.println();
+		
+		Car car3 = new Car("자가용","빨강");
+		System.out.println("car3.company : " + car3.company);
+		System.out.println("car3.model : " + car3.model);
+		System.out.println("car3.color : " + car3.color);
+		System.out.println();
+		
+		Car car4 = new Car("자가용","검정", 300);
+		System.out.println("car4.company : " + car4.company);
+		System.out.println("car4.model : " + car4.model);
+		System.out.println("car4.color : " + car4.color);
+		System.out.println("car4.maxSpeed : " + car4.maxSpeed);
+		System.out.println();
+		
+	}
+}
+```  
+
+### Getter와 Setter 메소드
+일반적으로 객체 지향 프로그래밍에서 객체의 데이터는 객체 외부에서 직접적으로 접근하는 것을 막는다. 그 이유는 객체의 데이터를 외부에서 마음대로 읽고 변경할 경우 객체의 무결성(결점이 없는 성질)이 깨어질 수 있기 때문이다.  
+이러한 문제점을 해결하기 위해 객체 지향 프로그래밍에서는 메소드를 통해서 데이터를 변경하는 방법을 선호한다. 데이터는 외부에서 접근할 수 없도록 막고 메소드는 공개해서 외부에서 메소드를 통해 데이터를 접근하도록 유도한다. 그 이유는 메소드는 매개값을 검증해서 유효한 값만 데이터로 저장할 수 있기 때문이다. 이러한 역할을 하는 메소드가 Setter이다.  
+예를 들어 자동차의 속도를 setSpeed() 메소드로 변경할 경우 다음과 같이 검증 코드를 작성할 수 있다.
+```{.java}
+void setSpeed(double speed) {
+	if(speed < 0) {
+		this.setSpeed = 0;
+		return;
+	} else {
+		this.speed = speed;
+	}
+}
+```  
+외부에서 객체의 데이터를 읽을 때도 메소드를 사용하는 것이 좋다. 객체 외부에서 객체의 필드값을 사용하기에 부적절한 경우도 있다. 이런 경우에는 메소드로 필드값을 가공한 후 외부로 전달하면 된다. 이런 메소드가 바로 Getter이다. 예를 들어 자동차의 속도를 마일에서 KM 단위로 환산해서 외부로 리턴해주는 getSpeed()메소드를 다음과 같이 작성할 수 있다.
+  
+```{.java}
+double getSpeed() {
+	double km = speed*1.6;
+	return km;
+}
+```  
+
+## [10/04]
+금일 배운 내용은 주로 예외처리에 관한 기본적인 내용과 기법이다.  
+배운 내용을 서술하도록 한다.  
