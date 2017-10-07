@@ -337,7 +337,7 @@ public class ArrayIndexOutOfBoundnsException {
 위 예제를 실행하면 3라인에서 ArrayIndexOutOfBoundsException이 발생한다. 그 이유는 두 개의 실행 매개값을 주지 않았기 때문에 args[0], args[1]과 같이 인덱스를 사용할 수 없다.  
   
 ***
-**** NumberFormatException
+#### NumberFormatException
 프로그램을 개발하다 보면 문자열로 되어 있는 데이터를 숫자로 변경하는 경우가 자주 발생한다. 문자열을 숫자로 변환하는 방법은 여러 가지가 있지만 가장 많이 사용되는 코드는 다음과 같다.
   
 | 반환 타입 | 메소드명(매개 변수)          | 설명                                 |
