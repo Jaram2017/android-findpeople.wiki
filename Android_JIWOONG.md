@@ -181,12 +181,12 @@ public class 클래스이름 {
 ```    
 여기서 public class 키워드는 클래스를 선언할 때 사용하며 반드시 소문자로 작성해야 한다. 클래스 이름 뒤에는 반드시 중괄호 {}를 붙여주는데, 중괄호 시작 { 은 클래스 선언의 시작을 알려주고 중괄호 끝 } 은 선언의 끝을 알려준다.  
   
-### [Student.java] 클래스 선언  
+#### [Student.java] 클래스 선언  
 ```{.java}
 public class Student{
 }
 ```  
-### [StudentExample.java] 클래스로 부터 객체 생성  
+#### [StudentExample.java] 클래스로 부터 객체 생성  
 ```{.java}
 public class StudentExample {
     public static void main(String[] args){
@@ -210,7 +210,7 @@ public class StudentExample {
 외부에서 제공되는 다양한 데이터들을 이용해서 객체를 초기화하려면 생성자도 다양화될 필요가 있다. 예를 들어 Car 객체를 생성할 때 외부에서 제공되는 데이터가 없다면 기본 생성자로 Car 객체를 생성해야 하고, 외부에서 model 데이터가 제공되거나 model과 color가 제공될 경우에도 Car 객체를 생성할 수 있어야 한다. 생성자가 하나뿐이라면 이러한 요구 조건을 수용할 수 없다. 그래서 자바는 다양한 방법으로 객체를 생성할 수 있도록 생성자(Overloading)을 제공한다. 생성자 오버로딩이란 매개 변수를 달리하는 생성자를 여러 개 선언하는 것을 말한다.  
   
   
-### [Car.java] 생성자의 오버로딩 
+#### [Car.java] 생성자의 오버로딩 
 ```{.java}
 public class Car {
 	//필드 
@@ -240,7 +240,7 @@ public class Car {
 }
 ```  
   
-### [CarExample.java] 객체 생성 시 생성자 선택
+#### [CarExample.java] 객체 생성 시 생성자 선택
 ```{.java}
 public class CarExample {
 	public static void main(String[] args) {
@@ -309,19 +309,81 @@ double getSpeed() {
 
 #### NullPointerException
 자바 프로그램에서 가장 빈번하게 발생하는 실행 예외는 java.lang.NullPointerException일 것이다. 이것은 객체 참조가 없는 상태, 즉 null 값을 갖는 참조 변수로 객체 접근 연산자인 도트(.)를 사용했을 때 발생한다. 객체가 없는 상태에서 객체를 사용하려 했으니 예외가 발생하는 것이다.  
-```{.java}
 
+#### [NullpointerExceptionExample.java] NullPointerException이 발생하는 경우
+```{.java}
+public class NullPointerExceptionExample {
+	public static void main(String[] args) {
+		String data = null;
+		System.out.println(data.toString());
+	}
+}
 ```  
-
+  
+***
+#### ArrayIndexOutOfBoundsException
+배열에서 인덱스 범위를 초과하여 사용할 경우 실행 예외인 java.lang.ArrayIndexOutOFBoundsException이 발생한다. 예를 들어 길이가 3인 int[] arr = new int[3] 배열을 선언했다면, 배열 항목을 지정하기 위해 arr[0]~arr[2]를 사용할 수 있다. 하지만 arr[3]을 사용하면 인덱스 범위를 초과했기 때문에 ArrayIndexOutOfBoundsException이 발생한다.
 ```{.java}
-
+public class ArrayIndexOutOfBoundnsException {
+	public static void main(String[] args) {
+		String data1 = args[0];
+		String data2 = args[1];
+		
+		System.out.println("args[0]: " + data1);
+		System.out.println("args[1]: " + data2);
+	}
+}
 ``` 
-
-
+위 예제를 실행하면 3라인에서 ArrayIndexOutOfBoundsException이 발생한다. 그 이유는 두 개의 실행 매개값을 주지 않았기 때문에 args[0], args[1]과 같이 인덱스를 사용할 수 없다.  
+  
+***
+**** NumberFormatException
+프로그램을 개발하다 보면 문자열로 되어 있는 데이터를 숫자로 변경하는 경우가 자주 발생한다. 문자열을 숫자로 변환하는 방법은 여러 가지가 있지만 가장 많이 사용되는 코드는 다음과 같다.
+  
+| 반환 타입 | 메소드명(매개 변수)          | 설명                                 |
+|-----------|------------------------------|--------------------------------------|
+| int       | Integer.parseInt(String s)   | 주어진 문자열을 정수로 변환해서 리턴 |
+| double    | Double.parseDouble(String s) | 주어진 문자열을 실수로 변환해서 리턴 |
+  
+Integer와 Double은 포장(Wrapper) 클래스라고 하는데, 11장에서 자세히 설명된다. 이 클래스의 정적 메소드인 parseXXX() 메소드를 이용하면 문자열을 숫자로 변환할 수 있다. 이 메소드들은 매개값인 문자열이 숫자로 변환될 수 있다면 숫자를 리턴하지만, 숫자로 변환될 수 없는 문자가 포함되어 있다면 java.lang.NumberFormatException을 발생시킨다.
+#### [NumberFormatExceptionExample.java] NumberFormatException이 발생하는 경우
 ```{.java}
-
+public class NumberFormatExceptionExample {
+	public static void main(String[] args) {
+		String data1 = "100";
+		String data2 = "a100";
+		
+		int value1 = Integer.parseInt(data1);
+		int value2 = Integer.parseInt(data2);
+		
+		int result = value1 + value2;
+		System.out.println(data1 + "+" + data2 + "=" + result);
+	}
+}
 ``` 
-
+data1 변수의 "100" 문자열은 숫자로 변환이 가능하기 때문에 6라인이 정상적으로 실행되지만, data2 변수의 "a100" 문자열은 숫자로 변환할 수 없기 때문에 다음과 같이 NumberFormatException이 발생한다.  
+  
+***
+#### ClassCastException
+타입 변환(Casting)은 상위 클래스와 하위 클래스 간에 발생하고 구현 클래스와 인터페이스 간에도 발생한다. 이러한 관계가 아니라면 클래스는 다른 클래스로 타입 변환할 수 없다. 억지로 타입 변환을 시도할 경우 ClassCastException이 발생한다.  
 ```{.java}
+public class ClassCastExceptionExample {
+	public static void main(String[] args) {
+		Dog dog = new Dog();
+		changeDog(dog);
 
+		Cat cat = new Cat();
+		changeDog(cat);
+	}
+	
+	public static void changeDog(Animal animal) {
+		Dog dog = (Dog) animal;
+	}
+}
+
+
+class Animal {}
+class Dog extends Animal {}
+class Cat extends Animal {}
 ``` 
+예제를 실행하면 12라인에서 ClassCastException이 발생한다. 그 이유는 7라인에서 Cat 객체를 매개값으로 주었기 때문에 Dog 타입으로 변환할 수 없다.  
