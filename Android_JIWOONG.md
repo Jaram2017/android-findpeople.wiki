@@ -270,36 +270,8 @@ public class CarExample {
 }
 
 ```  
-
-```{.java}
-public class CarExample {
-	public static void main(String[] args) {
-		Car car1 = new Car();
-		System.out.println("car1.company : " + car1.company);
-		System.out.println();
-		
-		Car car2 = new Car("자가용");
-		System.out.println("car2.company : " + car2.company);
-		System.out.println("car2.model : " + car2.model);
-		System.out.println();
-		
-		Car car3 = new Car("자가용","빨강");
-		System.out.println("car3.company : " + car3.company);
-		System.out.println("car3.model : " + car3.model);
-		System.out.println("car3.color : " + car3.color);
-		System.out.println();
-		
-		Car car4 = new Car("자가용","검정", 300);
-		System.out.println("car4.company : " + car4.company);
-		System.out.println("car4.model : " + car4.model);
-		System.out.println("car4.color : " + car4.color);
-		System.out.println("car4.maxSpeed : " + car4.maxSpeed);
-		System.out.println();
-		
-	}
-}
-```  
-
+  
+  
 ### Getter와 Setter 메소드
 일반적으로 객체 지향 프로그래밍에서 객체의 데이터는 객체 외부에서 직접적으로 접근하는 것을 막는다. 그 이유는 객체의 데이터를 외부에서 마음대로 읽고 변경할 경우 객체의 무결성(결점이 없는 성질)이 깨어질 수 있기 때문이다.  
 이러한 문제점을 해결하기 위해 객체 지향 프로그래밍에서는 메소드를 통해서 데이터를 변경하는 방법을 선호한다. 데이터는 외부에서 접근할 수 없도록 막고 메소드는 공개해서 외부에서 메소드를 통해 데이터를 접근하도록 유도한다. 그 이유는 메소드는 매개값을 검증해서 유효한 값만 데이터로 저장할 수 있기 때문이다. 이러한 역할을 하는 메소드가 Setter이다.  
@@ -322,7 +294,7 @@ double getSpeed() {
 	return km;
 }
 ```  
-
+***
 ## [10/04]
 금일 배운 내용은 주로 예외처리에 관한 기본적인 내용과 기법이다.  
 배운 내용을 서술하도록 한다.  
