@@ -3,6 +3,17 @@
 
 # [앱의 구조가 보여서 개발 방향이 보이는 정도의 공부가 목표.]  
 
+# 목차  
+[17-09-04](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#0904)  
+[17-09-06](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#0906)  
+[17-09-12](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#0912)  
+[17-09-15](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#0915)  
+[17-09-19](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#0919)  
+[17-09-21](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#0921)  
+[17-09-25](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#0925)  
+[17-09-28](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#0928)  
+[17-09-29](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#0929)  
+
 ## 공부 진행 순서  
 [xml]  
 1. linear layout  
