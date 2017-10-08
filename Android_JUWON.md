@@ -11,6 +11,7 @@
 07. [2017-09-25](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-09-25)
 08. [2017-09-29](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-09-29)
 09. [2017-10-01](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-10-01)
+10. [2017-10-08](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-10-08)
 
 ## 공부 책
 1. XML : XML 프로그래밍: 체계적으로 배우는 XML 원리와 응용, 한빛아카데미 (ISBN: 979-11-5664-181-0)
@@ -380,3 +381,48 @@ id 속성에 대해서는 일단 [2017-09-10](https://github.com/Jaram2017/andro
 
 ![20171001-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20171001-01.jpg)    
 [Example4-2의 스크린샷]
+
+## 2017-10-08
+
+### 안드로이드: Chapter 04- 기본 위젯 익히기
+
+저번에 진행한 내용에 이어서 설명하도록 하겠다.    
+이번에는 위젯, 컨테이너 뷰별로 내용을 TextView, Button, EditText, CheckBox, Switch, ToggleButton, RadioButton, RadioGroup, ImageView, ImageButton 순으로 다룬다. 그리고 이것들을 이용해 Java에서 프로그램으로서 활용하는 것 등을 다룬다.
+
+* TextView: 간단히 텍스트를 나타내는 위젯이다. 여기서 중요한 것은 TextView 자체가 아니라 TextView에서 사용되는 텍스트 관련 속성들이다. 텍스트 관련 속성들은 TextView뿐만 아니라 EditText, CheckBox, RadioButton 등의 텍스트를 사용하는 위젯들에서도 이 속성을 텍스트에 적용할 수 있다. 다음 하위 항목들은 텍스트 관련 속성들이다.
+  * text: 위젯에 나타나는 문자열을 표현한다. "문자열" 형식으로 값을 직접 입력하거나 "@string/변수명" 형식으로 지정한 후에 strings.xml 파일에 지정할 수 있다. 그리고 안드로이드 스튜디오에서 앱 제작시 직접 문자열로 작성하는것보다 @string을 이용하는 것을 권장하는데, 이는 strings.xml만 수정하면 다른 언어로도 앱을 쉽게 변환이 가능하기 때문이라고 한다.
+  * textColor: 글자의 색상을 지정한다. 지정값 형식은 전에 설명했던 background 속성과 같다.
+  * textSize: 글자의 크기를 지정한다. 단위로는 dp, px, in, mm, pt, sp를 쓸 수 있다.
+  * typeface: 글자의 글꼴을 지정한다. 값으로 sans, serif, monospace 등을 설정할 수 있고 기본값은 normal이다.
+  * textStyle: 글자의 스타일을 지정한다. 값으로 bold(두껍게), italic(기울여서), bold|italic(굵게+기울여서) 등을 설정할 수 있고 기본값은 normal이다.
+  * singleLine: 글이 길어 줄이 넘어갈 경우 강제로 한 줄까지만 출력하고 문자열의 맨뒤에 "..."을 표시한다. 값으로 true와 false를 설정할 수 있으며, 디폴트는 false이다.
+
+기본적으로는 XML에 위젯의 속성을 설정하지만 프로그램 실행 중에 모양을 바꾸거나 하고 싶을땐 Java 코드로 위젯 속성을 설정할 수 있다. Java코드에서 위젯 객체를 만들고 XML 위젯과 연결시킨 다음 `widget.setTextColor(Color.RED)` 처럼 설정한다. 메소드 이름은 보통 속성명 앞에 "set"을 붙여놓은 형태이고 매개변수는 속성값(문자열 또는 해당 객체의 멤버)으로 사용한다. 예를 들어 XML에서 TextView를 이렇게 작성했다고 해 보자.
+```{.xml}
+<!-- #00FF00은 Green이다. -->
+<TextView
+    android:id="+@id/textView"
+    android:typeface="serif"
+    android:textColor="#00FF00"
+    android:singleLine="true"
+    android:text="이것은 TextView입니다." />
+```
+를 XML은 단순히 id만 지정하고 나머지는 Java 코드에서 설정한다고 하면
+```{.xml}
+<!-- XML 코드 -->
+<TextView
+    android:id="+@id/textView" />
+```
+```{.java}
+// Java 코드
+Textview textView;
+textView = (TextView)findViewById(R.id.textView);
+
+textView.setColor(Color.GREEN);
+textView.setTypeface(Typeface.SERIF);
+textView.setSingleLine(true);
+textView.setText("이것은 TextView입니다.");
+```
+이렇게 XML에서 했던 것처럼 똑같이 구현할 수 있다.
+
+
