@@ -14,6 +14,7 @@
 8. [17-09-25](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#0925)  
 9. [17-09-28](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#0928)  
 10. [17-09-29](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#0929)  
+11. [17-10-14](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#1014)  
 
 ## 공부 진행 순서  
 [xml]  
