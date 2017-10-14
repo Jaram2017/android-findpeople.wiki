@@ -336,4 +336,12 @@ android:layout_rowSpan="숫자", android:layout_columnSpan="숫자"
 < 상하좌우스크롤을 사용하고싶으면 horizontalscrollview와 scrollview를 중첩해서 사용해야한다. >    
   
   
+# [10/14]  
+  
+  
+  
+  
+  
+  
+  
 # [Top](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK))
