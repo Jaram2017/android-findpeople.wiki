@@ -326,9 +326,9 @@ android:layout_rowSpan="숫자", android:layout_columnSpan="숫자"
   
   
 # [09/29]  
-- scroll view -  
-< scroll view는 한개의 뷰나 레이아웃만 포함할수있다. >  
-< scroll view가 스크롤을 하는거라 화면크기가 정해져 있지 않다. 그래서 하위view가 match_parent를 써도 인식을 못한다. >  
+< scroll view >  
+- scroll view는 한개의 뷰나 레이아웃만 포함할수있다.   
+- scroll view가 스크롤을 하는거라 화면크기가 정해져 있지 않다. 그래서 하위view가 match_parent를 써도 인식을 못한다.   
   
 [좌우스크롤]  
 => HorizontalScrollView를 사용해야한다.  
@@ -339,15 +339,28 @@ android:layout_rowSpan="숫자", android:layout_columnSpan="숫자"
   
   
 # [10/14]  
-- ExpandableListView -  
+< ExpandableListView >  
   
   
   
   
 # [10/16]  
-- 액티비티 여러개쓰기 -  
+< 액티비티 여러개쓰기 >  
 일단 MainActivity말고 다른Activity와 layout을 준비한다.  
 그다음 AndroidManifest.xml에 새로만든 Activity를 등록한다.<필수!!>  
+[AndroidManifest.xml]  
+Activity를 등록하려면 이 파일에 <activity>태그를 추가해줘야한다.  
+ex)
+<activity
+  android:name=".StartActivity"
+  android:label="아 안한다니까">
+    <intent-filter>
+      <action android:name="android.intent.action.MAIN" />
+
+      <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity>
+  
   
 [StartActivity]  
 Intent로 어떤 동작을할지 먼저 선언.  
@@ -355,10 +368,6 @@ ex) Intent intent = new Intent(this, 작동할activity.class);
   
 그다음 startActivity함수에 적용.  
 ex) startActivity(intent);  
-  
-  
-  
-  
   
   
   
