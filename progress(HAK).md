@@ -343,6 +343,23 @@ android:layout_rowSpan="숫자", android:layout_columnSpan="숫자"
   
   
   
+# [10/16]  
+- 액티비티 여러개쓰기 -  
+일단 MainActivity말고 다른Activity와 layout을 준비한다.  
+그다음 AndroidManifest.xml에 새로만든 Activity를 등록한다.<필수!!>  
+  
+[StartActivity]  
+Intent로 어떤 동작을할지 먼저 선언.  
+ex) Intent intent = new Intent(this, 작동할activity.class);  
+  
+그다음 startActivity함수에 적용.  
+ex) startActivity(intent);  
+  
+  
+  
+  
+  
+  
   
   
 # [Top](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK))
