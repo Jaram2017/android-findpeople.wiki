@@ -15,7 +15,8 @@
 9. [17-09-28](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#0928)  
 10. [17-09-29](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#0929)  
 11. [17-10-14](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#1014)  
-
+12. [17-10-16](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#1016)  
+  
 ## 공부 진행 순서  
 [xml]  
 1. linear layout  
