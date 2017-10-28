@@ -12,7 +12,7 @@
 08. [2017-09-29](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-09-29)
 09. [2017-10-01](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-10-01)
 10. [2017-10-08](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-10-08)
-11. [2017-10-28](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-10-28)
+11. [2017-10-29](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-10-29)
 
 ## 공부 책
 1. XML : XML 프로그래밍: 체계적으로 배우는 XML 원리와 응용, 한빛아카데미 (ISBN: 979-11-5664-181-0)
@@ -435,7 +435,7 @@ textView.setText("이것은 TextView입니다.");
 ![20171008-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20171008-01.jpg)    
 [Example4-3의 스크린샷]
 
-## 2017-10-28
+## 2017-10-29
 
 ### 안드로이드: Chapter 04- 기본 위젯 익히기
 
@@ -448,3 +448,19 @@ textView.setText("이것은 TextView입니다.");
 * Switch: 용도는 ToggleButton과 거의 같은 온/오프 상태 표시이며, xml에서 `android:checked` 속성을 사용할 수 있다. **사용하는 리스너와 오버라이드 메소드는 CheckBox와 같다.**
 * ToggleButton: 용도는 Switch와 거의 갗은 온/오프 상태 표시이며, xml서 `android:checked` 속성을 사용할 수 있다. **사용하는 리스너와 오버라이드 메소드는 체크박스와 같다.**
 * RadioButton: 라디오 버튼은 체크박스와 xml 속성이나 Java 메소드가 거의 동일하지만 용도는 다르다. 여러 개 중 하나만 선택하는 경우에 사용한다. 그래서 라디오버튼들끼리 독립적으로 사용하지 못하에 하기 위해 라디오버튼들을 라디오그룹(RadioGroup)으로 묶어준다. 라디오그룹은 라디오버튼들을 묶어주는 역할만 하지만 Java에서 가끔 메소드로 사용되는 것이 있는데, clearRadio()라는 메소드이다. 이 메소드는 라디오그룹 안에 체크된 것을 모두 해제해준다. 라디오버튼 사용에서 주의할 점이 2가지가 있는데, 하나는 **각 라디오버튼의 id속성이 꼭 있어야 한다**는 것이다. id속성이 없으면 해당 라디오버튼이 계속 선택된 것으로 지정되며 *선택 해제가 되지 않는다*. 다른 하나는 **Java에서 구현할 때 체크박스처럼이 아닌 라디오그룹 자체를 선언해야 한다**는 점이다. **라디오버튼이 조작될 때 동작하는 리스너는 `CompoundButton.OnCheckedChangeListener`이고 오버라이드 메소드는 `onCheckedChanged(RadioGroup group, int checkedID)`이다.**
+
+다음은 이미지뷰(ImageView)와 이미지버튼(ImageButton)인데, 이 둘은 간단하다. ImageView는 말 그대로 이미지를 출력하는 위젯으로 그림이 필요하거나 화면을 화려하게 구성할 때 사용한다. 그리고 ImageButton은 이미지를 입힌 곳을 버튼처럼 활용하고 싶을 때 사용한다. 그림 파일은 일반적으로 프로젝트의 res/drowable 폴더에 있어야 하며 xml에서 접근은 "@drawable/PictureID" 형식으로 한다. PictureID는 그림 파일 이름이며 예를 들어 picture01.png를 사용하려고 하면 "@drawable/picture01"같이 접근하면 된다. ~~같은 이름의 다른 확장자 그림 파일의 경우는.. 아직 안알아보았음~~
+
+이미지뷰나 이미지버튼에 쓰이는 xml속성은 크게 4가지가 있다.    
+* src: 이미지의 경로를 나타낸다. 여기서 @drawable/PictureID를 사용한다.
+* maxWidth, maxHeight: 이미지의 최대 크기를 설정한다. 주로 dp, px 단위를 사용한다.
+* layout_width, layout_height: 이미지뷰(이미지버튼) 자체에 대한 크기를 설정한다.  주로 dp, px 단위를 사용한다.
+* scaleType: 이미지의 확대/축소 방식을 지정하는 속성이다. 총 8가지 값을 지정할 수 있다. (밑의 8가지 값에 대한 내용은 http://mainia.tistory.com/2426 의 내용을 가져왔다.)
+  * center: 이미지뷰의 가로/세로 크기에 맞게 원본 크기의 이미지를 잘라서 맞춘다. 이미지 크기가 이미지뷰 크기보다 크면 이미지뷰 크기에 맞추어 잘라낸다.
+  * centerCrop: 이미지뷰의 크기에 이미지를 끼워 맞춘다. 빈공간 없이 맞추기 때문에 가로/세로 균형이 맞지 않는다면 이미지가 찌그러진다.
+  * centerInside: centerCrop처럼 끼워맞추되 이미지 가로/세로 비율을 동일하게 한다. 그래서 이미지가 찌그러질 일이 없다. 이미지 크기가 이미지뷰의 크기보다 작으면 원본 크기 그대로 두고 중앙을 맞춘다.
+  * fitCenter: 이미지의 비율에 맞게 줄여서 이미지뷰 위젯에 넣는다. centerInside와 비슷하지만 다른 점은 이미지 크기가 이미지뷰의 크기보다 작으면 이미지뷰의 크기에 맞게 이미지를 확대한다는 점이다.
+  * fitXY: 이미지뷰의 크기에 이미지를 맞춘다. 이미지가 클 경우 centerCrop과 결과가 같지만 작을 경우에는 이미지를 확대시켜서 맞춘다.
+  * fitStart: 이미지가 크거나 작을 경우 가로/세로를 동일한 비율로 줄여서 이미지뷰 "상단"에 맞춘다. 이미지의 가로/세로 크기가 동일하지 않기 때문에 아래쪽이 비게 된다.
+  * fitEnd: fitStart와 반대이다. 이미지를 이미지뷰의 "하단"에 맞춘다.
+  * matrix: 이미지를 다양한 방법으로 조절할 수 있다. 추가 xml 속성을으로 적용할 수 있다. 예를 들어 이미지를 200px만큼 잘라서 이미지뷰에 넣도록 설정하려면 `android:scaleType="matrix" android:scrollX="200px" android:scrollY="200px"` 이렇게 설정한다. 그 외에도 다양한 방법들이 있다.
