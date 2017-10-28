@@ -12,10 +12,11 @@
 08. [2017-09-29](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-09-29)
 09. [2017-10-01](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-10-01)
 10. [2017-10-08](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-10-08)
+11. [2017-10-28](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-10-28)
 
 ## 공부 책
 1. XML : XML 프로그래밍: 체계적으로 배우는 XML 원리와 응용, 한빛아카데미 (ISBN: 979-11-5664-181-0)
-2. 안드로이드: Android Studio를 활용한 안드로이드 프로그래밍, 한빛아카데미 (ISBN: 979-11-5664-248-0)
+2. 안드로이드: Android Studio를 활용한 안드로이드 프로그래밍, 한빛아카데미 (ISBN: 979-11-5664-312-8)
 
 ## 2017-09-03
 ### XML: Chapter 02 - XML 문법 기초
@@ -433,3 +434,14 @@ textView.setText("이것은 TextView입니다.");
 
 ![20171008-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20171008-01.jpg)    
 [Example4-3의 스크린샷]
+
+## 2017-10-28
+
+### 안드로이드: Chapter 04- 기본 위젯 익히기
+
+오늘은 Chapter 04의 나머지, '기본 위젯 활용하기' 에서 컴파운드버튼과 이미지에 관한 위젯을 설명하고 예제를 풀어 챕터를 마무리하겠다.
+
+컴파운드버튼(CompoundButton)이란 Button 클래스의 하위 클래스로, 밑으로 체크박스(CheckBox), 라디오버튼(RadioButton), 스위치(Switch), 토글버튼(ToggleButton) 위젯이 있다.    
+컴파운드버튼에서 중요한 것은 **Java 코드에서 어떻게 어떤 리스너로 활용을 해야 하는지**를 알아야 한다는 점이다. 뒤에 설명할 때 어떤 리스너와 메소드를 쓰는지도 설명하겠다.
+
+* CheckBox: 클릭할 때마다 상태가 체크와 언체크로 바뀌는 위젯이다. RadioButton처럼 그룹으로 묶지 않으며 개별적으로 작동할 수 있어 CheckBox를 여러 개 만들어놓으면 여러 개를 동시에 체크하는 상황을 연출할 수 있다. xml 내에서는 android:checked라는 속성을 사용할 수 있어 처음 로딩 때 미리 체크가 되어있도록 설정할 수 있다. 이 속성의 값은 "true" 또는 "false"이며, 기본값은 "false'이다. Java코드에서는 xml의 android:checked의 기능과 똑같은 setChecked()를 사용할 수 있고 체크가 되었는지를 확인하는 isChecked(), 체크 상태를 뒤집어주는 toggle() 등의 메소드도 사용할 수 있다. 체크박스가 변경될 때 동작하는 리스너는 `CompoundButton.OnCheckedChangeListener`이고 내부에서 쓰이는 메소드는 `onCheckedChanged(CompoundButton buttonView, boolean isChecked)`이다.
