@@ -469,5 +469,5 @@ textView.setText("이것은 TextView입니다.");
 내용은 이렇다. 이미지를 라디오버튼을 눌러서 바꾸는 프로그램인데 그 전에 토글버튼으로 이 내용을 표시할지 말지에 대해 온/오프를 한다.    
 토글버튼으로 내용이 보이게나 안보이게 설정하려면 Java에서 `setVisibility()` 메소드를 사용한다. `setVisibility()` 메소드에 매개변수를 집어넣어 설정하는데, 그 매개변수 값은 `android.view.View.VISIBLE` (= 0) (보이게 하는 값), `android.view.View.INVISIBLE` ( = 4) (안보이게 하는 값) 이 두 가지 중 하나이다. 그 외에는 버튼이 눌릴 때마다 내용을 바꾸어주도록 하는 것 뿐이다.
 
-![20171008-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20171029-01.jpg)    
+![20171029-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20171029-01.jpg)    
 [Example4-4의 스크린샷]
