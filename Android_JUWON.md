@@ -447,7 +447,7 @@ textView.setText("이것은 TextView입니다.");
 * CheckBox: 클릭할 때마다 상태가 체크와 언체크로 바뀌는 위젯이다. RadioButton처럼 그룹으로 묶지 않으며 개별적으로 작동할 수 있어 CheckBox를 여러 개 만들어놓으면 여러 개를 동시에 체크하는 상황을 연출할 수 있다. xml 내에서는 `android:checked`라는 속성을 사용할 수 있어 처음 로딩 때 미리 체크가 되어있도록 설정할 수 있다. 이 속성의 값은 "true" 또는 "false"이며, 기본값은 "false'이다. Java코드에서는 xml의 android:checked의 기능과 똑같은 setChecked()를 사용할 수 있고 체크가 되었는지를 확인하는 isChecked(), 체크 상태를 뒤집어주는 toggle() 등의 메소드도 사용할 수 있다. **체크박스가 변경될 때 동작하는 리스너는 `CompoundButton.OnCheckedChangeListener`이고 오버라이드 메소드는 `onCheckedChanged(CompoundButton buttonView, boolean isChecked)`이다.**
 * Switch: 용도는 ToggleButton과 거의 같은 온/오프 상태 표시이며, xml에서 `android:checked` 속성을 사용할 수 있다. **사용하는 리스너와 오버라이드 메소드는 CheckBox와 같다.**
 * ToggleButton: 용도는 Switch와 거의 갗은 온/오프 상태 표시이며, xml서 `android:checked` 속성을 사용할 수 있다. **사용하는 리스너와 오버라이드 메소드는 체크박스와 같다.**
-* RadioButton: 라디오 버튼은 체크박스와 xml 속성이나 Java 메소드가 거의 동일하지만 용도는 다르다. 여러 개 중 하나만 선택하는 경우에 사용한다. 그래서 라디오버튼들끼리 독립적으로 사용하지 못하에 하기 위해 라디오버튼들을 라디오그룹(RadioGroup)으로 묶어준다. 라디오그룹은 라디오버튼들을 묶어주는 역할만 하지만 Java에서 가끔 메소드로 사용되는 것이 있는데, clearRadio()라는 메소드이다. 이 메소드는 라디오그룹 안에 체크된 것을 모두 해제해준다. 라디오버튼 사용에서 주의할 점이 2가지가 있는데, 하나는 **각 라디오버튼의 id속성이 꼭 있어야 한다**는 것이다. id속성이 없으면 해당 라디오버튼이 계속 선택된 것으로 지정되며 *선택 해제가 되지 않는다*. 다른 하나는 **Java에서 구현할 때 체크박스처럼이 아닌 라디오그룹 자체를 선언해야 한다**는 점이다. **라디오버튼이 조작될 때 동작하는 리스너는 `CompoundButton.OnCheckedChangeListener`이고 오버라이드 메소드는 `onCheckedChanged(RadioGroup group, int checkedID)`이다.**
+* RadioButton: 라디오 버튼은 체크박스와 xml 속성이나 Java 메소드가 거의 동일하지만 용도는 다르다. 여러 개 중 하나만 선택하는 경우에 사용한다. 그래서 라디오버튼들끼리 독립적으로 사용하지 못하에 하기 위해 라디오버튼들을 라디오그룹(RadioGroup)으로 묶어준다. 라디오그룹은 라디오버튼들을 묶어주는 역할만 하지만 Java에서 가끔 메소드로 사용되는 것이 있는데, clearRadio()라는 메소드이다. 이 메소드는 라디오그룹 안에 체크된 것을 모두 해제해준다. 라디오버튼 사용에서 주의할 점이 2가지가 있는데, 하나는 **각 라디오버튼의 id속성이 꼭 있어야 한다**는 것이다. id속성이 없으면 해당 라디오버튼이 계속 선택된 것으로 지정되며 *선택 해제가 되지 않는다*. 다른 하나는 **Java에서 구현할 때 체크박스처럼이 아닌 라디오그룹 자체를 선언해야 한다**는 점이다. **라디오버튼이 조작될 때 동작하는 리스너는 `RadioGroup.OnCheckedChangeListener`이고 오버라이드 메소드는 `onCheckedChanged(RadioGroup group, int checkedID)`이다.**
 
 다음은 이미지뷰(ImageView)와 이미지버튼(ImageButton)인데, 이 둘은 간단하다. ImageView는 말 그대로 이미지를 출력하는 위젯으로 그림이 필요하거나 화면을 화려하게 구성할 때 사용한다. 그리고 ImageButton은 이미지를 입힌 곳을 버튼처럼 활용하고 싶을 때 사용한다. 그림 파일은 일반적으로 프로젝트의 res/drowable 폴더에 있어야 하며 xml에서 접근은 "@drawable/PictureID" 형식으로 한다. PictureID는 그림 파일 이름이며 예를 들어 picture01.png를 사용하려고 하면 "@drawable/picture01"같이 접근하면 된다. ~~같은 이름의 다른 확장자 그림 파일의 경우는.. 아직 안알아보았음~~
 
@@ -467,9 +467,7 @@ textView.setText("이것은 TextView입니다.");
 
 위 내용들을 바탕으로 예제 4-4를 풀어보았다.    
 내용은 이렇다. 이미지를 라디오버튼을 눌러서 바꾸는 프로그램인데 그 전에 토글버튼으로 이 내용을 표시할지 말지에 대해 온/오프를 한다.    
-토글버튼으로 내용이 보이게나 안보이게 설정하려면 Java에서 `setVisibility()` 메소드를 사용한다. `setVisibility()` 메소드에 매개변수를 집어넣어 설정하는데, 그 매개변수 값은 android.view.View.VISIBLE (보이게 하는 값), android.view.View.INVISIBLE (안보이게 하는 값) 이 두 가지 중 하나이다. 그 외에는 버튼이 눌릴 때마다 내용을 바꾸어주도록 하는 것 뿐이다.
+토글버튼으로 내용이 보이게나 안보이게 설정하려면 Java에서 `setVisibility()` 메소드를 사용한다. `setVisibility()` 메소드에 매개변수를 집어넣어 설정하는데, 그 매개변수 값은 `android.view.View.VISIBLE` (= 0) (보이게 하는 값), `android.view.View.INVISIBLE` ( = 4) (안보이게 하는 값) 이 두 가지 중 하나이다. 그 외에는 버튼이 눌릴 때마다 내용을 바꾸어주도록 하는 것 뿐이다.
 
-
+![20171008-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20171029-01.jpg)    
 [Example4-4의 스크린샷]
-
-**(2017-10-29)현재 Android Studio 3.0 업그레이드 이후 발생하는 문제들로 인해 제작한 앱을 테스트하지 못해 깃허브에 올리지 못하고 있습니다.**
