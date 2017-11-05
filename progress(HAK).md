@@ -382,8 +382,17 @@ BaseExpandableListAdapter를 상속해서 커스텀ExpandListViewAdapter를 구�
 사용자가 정의할수있기 때문에 hashmap이 아니라 list로 주어도 상관없다.  
 Child는 클래스를 새로만들어서 값을 저장했다.  
   
-getGroupView함수에서 parentlist의 각각의 row를 받는다(?).  
-주의할점은 childview를 반환할때(getChild함수) 그룹포지션과 차일드포지션을 int로 받는다.  
+(상속받는 함수들)  
+- getGroup(int groupPosition) = parentlist에서 groupPosition을 반환한다.  
+- getGroupCount() = 그룹사이즈 반환  
+- getGroupId(int groupPosition) = 그룹ID반환  
+- getGroupView(int groupPosition, boolean isExpanded) = 그룹view 각각의 row(row에 대한 설정 가능)  
+- getChild(int groupPosition, int childPosition) = childview반환  
+주의할점은 childview를 반환할때(getChild함수) 그룹포지션과 차일드포지션을 무조건int로 받는다.  
+- getChildrenCount(int groupPosition) = childview 사이즈 반환  
+- getChildId(int groupPosition, int childPosition) = childview id반환  
+- getChildView(int groupPosition, int childPosition, boolean isLastChild) = childview 각각의 row(row에 대한 설정 가능)  
+  
   
 간단한 예제코드라서 위의 이미지처럼 데이터를 따로 받아오는게 아니라 MainActivity에서 데이터값을 바로 넣어줬다.  
   
