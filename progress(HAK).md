@@ -396,6 +396,7 @@ Child는 클래스를 새로만들어서 값을 저장했다.
   
 간단한 예제코드라서 위의 이미지처럼 데이터를 따로 받아오는게 아니라 MainActivity에서 데이터값을 바로 넣어줬다.  
 ex)  
+
         ArrayList<String> child = new ArrayList<String>();
         child.add(0, "first");
         child.add(1, "second");
