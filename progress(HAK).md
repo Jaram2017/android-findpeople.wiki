@@ -344,12 +344,13 @@ ExpandableListView를 사용하는 이유는 ListView안에 ListView를 넣고 �
 ExpandalbeListView도 기본구성은 ListView와 같다.(Data -> ExpandableAdapter -> ExpandableListView)  
 ![](https://raw.githubusercontent.com/Jaram2017/android-findpeople/20126c5e17cda8bd0015c460f7dcbea8b066c2c0/image_hak/listview/adapter.PNG)  
   
- <xml>  
-ExpandableListView의 'android:groupindicator=""'속성은 ![](https://github.com/Jaram2017/android-findpeople/blob/SungHak/image_hak/listview/groupindicator.PNG?raw=true)  
+ [xml]  
+ExpandableListView의 android:groupindicator=""속성은  
+![](https://github.com/Jaram2017/android-findpeople/blob/SungHak/image_hak/listview/groupindicator.PNG?raw=true)  
 이미지의 위쪽화살표 부분을 정의하고 사용자가 바꿀수있다.  
 ExpandbleListView는 xml파일이 두개 필요하다.(parent listview, child listview)  
   
- <adapter>  
+ [adapter]  
 BaseExpandableListAdapter를 상속해서 커스텀ExpandListViewAdapter를 구성한다.  
 내가 작성한 코드는 HashMap을 이용해서 parent를 key로 주고 value를 child로 주었다.  
 사용자가 정의할수있기 때문에 hashmap이 아니라 list로 주어도 상관없다.  
