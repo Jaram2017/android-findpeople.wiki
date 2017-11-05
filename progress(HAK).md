@@ -340,15 +340,25 @@ android:layout_rowSpan="숫자", android:layout_columnSpan="숫자"
   
 # [11/05]  
 < ExpandableListView >  
-ExpandableListView를 사용하는 이유는 ListView안에 ListView를 넣고 싶을 때 사용한다.  
-ExpandalbeListView도 기본구성은 ListView와 같다.![](https://raw.githubusercontent.com/Jaram2017/android-findpeople/20126c5e17cda8bd0015c460f7dcbea8b066c2c0/image_hak/listview/adapter.PNG)  
+ExpandableListView를 사용하는 이유는 ListView안에 ListView를 넣고 싶을 때 사용한다.(ListView안에 ListView를 안만들어도 됨)  
+ExpandalbeListView도 기본구성은 ListView와 같다.(Data -> ExpandableAdapter -> ExpandableListView)  
+![](https://raw.githubusercontent.com/Jaram2017/android-findpeople/20126c5e17cda8bd0015c460f7dcbea8b066c2c0/image_hak/listview/adapter.PNG)  
   
  <xml>  
 ExpandableListView의 'android:groupindicator=""'속성은 ![](https://github.com/Jaram2017/android-findpeople/blob/SungHak/image_hak/listview/groupindicator.PNG?raw=true)  
 이미지의 위쪽화살표 부분을 정의하고 사용자가 바꿀수있다.  
+ExpandbleListView는 xml파일이 두개 필요하다.(parent listview, child listview)  
   
-ExpandbleListView는 xml파일이 두개 필요하다.(parent listview, childlistview)  
+ <adapter>  
+BaseExpandableListAdapter를 상속해서 커스텀ExpandListViewAdapter를 구성한다.  
+내가 작성한 코드는 HashMap을 이용해서 parent를 key로 주고 value를 child로 주었다.  
+사용자가 정의할수있기 때문에 hashmap이 아니라 list로 주어도 상관없다.  
+Child는 클래스를 새로만들어서 값을 저장했다.  
   
+getGroupView함수에서 parentlist의 각각의 row를 받는다(?).  
+주의할점은 childview를 반환할때(getChild함수) 그룹포지션과 차일드포지션을 int로 받는다.  
+  
+간단한 예제코드라서 위의 이미지처럼 데이터를 따로 받아오는게 아니라 MainActivity에서 데이터값을 바로 넣어줬다.  
   
 # [10/16]  
 < 액티비티 여러개쓰기 >  
