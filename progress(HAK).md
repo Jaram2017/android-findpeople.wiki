@@ -14,7 +14,7 @@
 8. [17-09-25](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#0925)  
 9. [17-09-28](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#0928)  
 10. [17-09-29](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#0929)  
-11. [17-10-14](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#1014)  
+11. [17-11-05](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#1014)  
 12. [17-10-16](https://github.com/Jaram2017/android-findpeople/wiki/progress(HAK)#1016)  
   
 ## 공부 진행 순서  
@@ -338,10 +338,16 @@ android:layout_rowSpan="숫자", android:layout_columnSpan="숫자"
 < 상하좌우스크롤을 사용하고싶으면 horizontalscrollview와 scrollview를 중첩해서 사용해야한다. >    
   
   
-# [10/14]  
+# [11/05]  
 < ExpandableListView >  
+ExpandableListView를 사용하는 이유는 ListView안에 ListView를 넣고 싶을 때 사용한다.  
+ExpandalbeListView도 기본구성은 ListView와 같다.![](https://raw.githubusercontent.com/Jaram2017/android-findpeople/20126c5e17cda8bd0015c460f7dcbea8b066c2c0/image_hak/listview/adapter.PNG)  
   
+ <xml>  
+ExpandableListView의 'android:groupindicator=""'속성은 ![](https://github.com/Jaram2017/android-findpeople/blob/SungHak/image_hak/listview/groupindicator.PNG?raw=true)  
+이미지의 위쪽화살표 부분을 정의하고 사용자가 바꿀수있다.  
   
+ExpandbleListView는 xml파일이 두개 필요하다.(parent listview, childlistview)  
   
   
 # [10/16]  
