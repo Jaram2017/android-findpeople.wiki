@@ -13,6 +13,7 @@
 09. [2017-10-01](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-10-01)
 10. [2017-10-08](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-10-08)
 11. [2017-10-29](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-10-29)
+12. [2017-11-06](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-11-06)
 
 ## 공부 책
 1. XML : XML 프로그래밍: 체계적으로 배우는 XML 원리와 응용, 한빛아카데미 (ISBN: 979-11-5664-181-0)
@@ -471,3 +472,37 @@ textView.setText("이것은 TextView입니다.");
 
 ![20171029-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20171029-01.jpg)    
 [Example4-4의 스크린샷]
+
+
+## 2017-10-29
+
+### 안드로이드: Chapter 04- 기본 위젯 익히기
+
+오늘은 이 챕터의 마지막에 있는 예제 3개를 풀어보는 것으로 이 챕터를 마무리하겠다. 여태 배운 내용만 잘 활용하면 쉽게 풀 수 있다.
+
+#### 연습문제 4-7 (Problem4-7)
+
+체크박스를 선택할 때마다 버튼의 속성이 설정되도록 앱을 작성하는 문제이다. 이 문제는 체크박스 3개와 체크박스를 선택함으로서 속성이 적용될 버튼이 1개 필요하다. 이 문제의 핵심은 Java 코드이며 체크박스의 체크항목이 변할 때마다 반응하는 리스너를 이용하여 버튼의 속성을 변경해 주면 된다.
+
+![20171106-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20171106-01.jpg)    
+[Problem4-7의 스크린샷]
+
+#### 연습문제 4-8 (Problem4-8)
+
+EditText가 눌릴 때마다 적힌 글자가 Toast 메시지로 나오도록 앱을 작성하는 문제이다. 이 문제도 마찬가지로 핵심은 Java코드이며 EditText가 눌리면 반응하는 리스너에 EditText에서 가져온 데이터로 Toast show()를 하면 된다.
+
+![20171106-02](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20171106-02.jpg)    
+[Problem4-8의 스크린샷]
+
+#### 연습문제 4-9 (Problem4-9)
+
+버튼 하나에 이미지를 넣고 버튼을 클릭하면 밑의 이미지가 10˚씩 회전하도록 앱을 작성하는 문제이다. 이 문제가 연습문제 3문제 중 가장 어려운 문제인데 버튼 안에 이미지를 넣어야 하는 부분에서 어렵다. 그것도 대충 배치가 아니라 양쪽에 이미지가 각각 있고 가운데에 텍스트가 있는 구조이다. 이 경우 ~ 하면 된다.    
+이 문제에서는 이렇게 했다.
+
+![20171106-03](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20171106-03.PNG)    
+[버튼에 이미지를 넣은 코드]
+
+나머지는 위에서 하던 것처럼 버튼에 반응하는 리스너에 이미지 각도를 조정하는 코드를 넣으면 된다.
+
+![20171106-04](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20171106-04.jpg)
+[Problem4-9의 스크린샷]
