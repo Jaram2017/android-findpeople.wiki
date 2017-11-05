@@ -474,7 +474,7 @@ textView.setText("이것은 TextView입니다.");
 [Example4-4의 스크린샷]
 
 
-## 2017-10-29
+## 2017-11-06
 
 ### 안드로이드: Chapter 04- 기본 위젯 익히기
 
