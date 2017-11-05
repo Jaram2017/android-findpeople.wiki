@@ -347,7 +347,7 @@ ExpandalbeListView도 기본구성은 ListView와 같다.(Data -> ExpandableAdap
  [xml]  
 ExpandableListView의 android:groupindicator=""속성은  
 ![](https://github.com/Jaram2017/android-findpeople/blob/SungHak/image_hak/listview/groupindicator.PNG?raw=true)  
-이미지의 위쪽화살표 부분을 정의하고 사용자가 바꿀수있다.  
+이미지의 위쪽화살표 부분(^ Android)을 정의하고 사용자가 바꿀수있다.  
 ExpandbleListView는 xml파일이 두개 필요하다.(parent listview, child listview)  
   
  [adapter]  
