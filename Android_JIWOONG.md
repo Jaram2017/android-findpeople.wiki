@@ -179,3 +179,4 @@ Linearlayout를 중첩해서 만들어보자.
 ![Imgur](https://i.imgur.com/B1QXVNV.png)
 ![Imgur](https://i.imgur.com/jZpKqsm.png)
   
+## [11/06] ##  
