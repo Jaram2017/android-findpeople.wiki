@@ -158,7 +158,11 @@ Linearlayout를 중첩해서 만들어보자.
  </LinearLayout>
   
 </LinearLayout>
-
+글자가 보이지 않아서 사진으로 대체함
+  
+![Imgur](https://i.imgur.com/apDRplD.png)
+  
+  
 이런식으로 구성하면 간단하게 중첩 리니어 레이아웃 구성이 가능하다.
   
 일단 나와있는 예제를 풀고자 하였지만
