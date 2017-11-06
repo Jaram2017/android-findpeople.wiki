@@ -164,10 +164,12 @@ Linearlayout를 중첩해서 만들어보자.
 일단 나와있는 예제를 풀고자 하였지만
 글 작성에 오류가 있는지 리니어레이아웃 한쪽은 보이지가 않는다.
 다시 한번 체크해봐야될것 같다.
+  
 ![Imgur](https://i.imgur.com/xWnamHh.png)
   
   
-다음 내용으로 정리해놓은 것은 배경 색이다.  
+다음 내용으로 정리해놓은 것은 배경 색이다.
+    
 ![Imgur](https://i.imgur.com/QkPmWRv.png)
 ![Imgur](https://i.imgur.com/BsGV9tL.png)
 ![Imgur](https://i.imgur.com/B1QXVNV.png)
