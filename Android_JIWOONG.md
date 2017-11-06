@@ -141,7 +141,7 @@ Relative Layout에 관하여 간단하게 연습을 해보았다.
   
 
 
-## [11/05] ##
+## [11/06] ##
 Linearlayout에 관한 내용을 부실하게 공부한 것 같아서
 복습삼아서 다시 한번 공부하였다.
 
@@ -178,5 +178,4 @@ Linearlayout를 중첩해서 만들어보자.
 ![Imgur](https://i.imgur.com/BsGV9tL.png)
 ![Imgur](https://i.imgur.com/B1QXVNV.png)
 ![Imgur](https://i.imgur.com/jZpKqsm.png)
-  
-## [11/06] ##  
+   
