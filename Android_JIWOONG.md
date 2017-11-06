@@ -139,4 +139,37 @@ Relative Layout에 관하여 간단하게 연습을 해보았다.
 ![Imgur](https://i.imgur.com/K1N3FLg.png)
 위의 코드 예시에서 이름을 영어로 바꾼 내용이다.  
   
+
+
+## [11/05] ##
+Linearlayout에 관한 내용을 부실하게 공부한 것 같아서
+복습삼아서 다시 한번 공부하였다.
+
+Linearlayout를 중첩해서 만들어보자.
+
+<LinearLayout>
+  
+ <LinearLayout>
+  
+ </LinearLayout>
+  
+ <LinearLayout>
+  
+ </LinearLayout>
+  
+</LinearLayout>
+
+이런식으로 구성하면 간단하게 중첩 리니어 레이아웃 구성이 가능하다.
+  
+일단 나와있는 예제를 풀고자 하였지만
+글 작성에 오류가 있는지 리니어레이아웃 한쪽은 보이지가 않는다.
+다시 한번 체크해봐야될것 같다.
+![Imgur](https://i.imgur.com/xWnamHh.png)
+  
+  
+다음 내용으로 정리해놓은 것은 배경 색이다.  
+![Imgur](https://i.imgur.com/QkPmWRv.png)
+![Imgur](https://i.imgur.com/BsGV9tL.png)
+![Imgur](https://i.imgur.com/B1QXVNV.png)
+![Imgur](https://i.imgur.com/jZpKqsm.png)
   
