@@ -178,4 +178,9 @@ Linearlayout를 중첩해서 만들어보자.
 ![Imgur](https://i.imgur.com/BsGV9tL.png)
 ![Imgur](https://i.imgur.com/B1QXVNV.png)
 ![Imgur](https://i.imgur.com/jZpKqsm.png)
+
+
+## [11/13] ##
+Do it! 안드로이드 프로그래밍으로 체계적으로 공부 계획
+강의 6개를 듣고 한번에 정리할 예정
    
