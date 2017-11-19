@@ -247,3 +247,6 @@ class Dog extends Animal {}
 class Cat extends Animal {}
 ``` 
 예제를 실행하면 12라인에서 ClassCastException이 발생한다. 그 이유는 7라인에서 Cat 객체를 매개값으로 주었기 때문에 Dog 타입으로 변환할 수 없다.  
+  
+  
+## [11/19] ##
