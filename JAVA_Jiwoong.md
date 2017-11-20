@@ -249,6 +249,7 @@ class Cat extends Animal {}
 예제를 실행하면 12라인에서 ClassCastException이 발생한다. 그 이유는 7라인에서 Cat 객체를 매개값으로 주었기 때문에 Dog 타입으로 변환할 수 없다.  
   
   
+***
 ## [11/19] ##  
   
 ## 자바 패키지
@@ -261,4 +262,58 @@ class Cat extends Animal {}
 ### 클래스 경로명
 * 패키지 이름과 클래스 이름으로 완성  
 ![패키지1](https://i.imgur.com/ahZISc4.png)  
+  
+예시  
+```{.java}
+public class GoodCalc extends Calculator{
+	public int add(int a, int b) {
+		return a+b;
+	}
+	public int subtract(int a, int b) {
+		return a-b;
+	}
+	public double average(int[] a) {
+		double sum = 0;
+		for(int i=0; i < a.length; i++)
+			sum += a[i];
+		return sum/a.length;
+	}
+	
+	public static void main(String[] args) {
+		Calculator c = new GoodCalc();
+		System.out.println(c.add(2, 3));
+		System.out.println(c.subtract(2, 3));
+		System.out.println(c.average(new int[] {2,3,4}));
+	}
+	
+	
+}
+
+
+abstract class Calculator{
+	public abstract int add(int a, int b);
+	public abstract int subtract(int a, int b);
+	public abstract double average(int[] a);
+}
+```  
+  
+*** 
+## [11/20] ##
+  
+## JDK의 주요 패키지
+* java.lang
+** 스트링, 수학 함수, 입출력 등 자바 프로그래밍에 필요한 기본적인 클래스와 인터페이스  
+** 자동으로 import 됨 - import 문 필요 없음
+  
+* java.util  
+** 날짜, 시간, 벡터, 해시맵 등과 같은 다양한 유틸리티 클래스와 인터페이스 제공  
+  
+* java.io  
+** 키보드, 모니터, 프린터, 디스크 등에 입출력을 할 수 있는 클래스와 인터페이스 제공  
+  
+* java.awt  
+** GUI 프로그램을 작성하기 위한 AWT 패키지  
+  
+* java.swing
+** GUI 프로그래밍을 작성하기 위한 스윙 패키지  
   
