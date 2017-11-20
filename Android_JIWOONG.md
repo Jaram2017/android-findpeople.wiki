@@ -215,6 +215,7 @@ LayoutParams(레이아웃 파라미터)의 주요 속성은 다음과 같다.
   
   
   
+***
 3행3열의 GridLayout을 간단하게 만들어보았다.
-![Test1](https://i.imgur.com/0wHWrsB.png)
+![Test1](https://i.imgur.com/0wHWrsB.png)  
 [코드예시](https://github.com/Jaram2017/android-findpeople/blob/Jiwoong/GridLayoutTest.xml)
