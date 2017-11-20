@@ -539,3 +539,21 @@ EditText가 눌릴 때마다 적힌 글자가 Toast 메시지로 나오도록 �
 LinearLayout을 사용하면서 중요하진 않지만 주의할 점을 아래에 적어두었다.
 * 레이아웃에 위젯들을 배치할 때 위젯의 크기를 고려하지 않고 너무 많이 배치해 놓으면 화면에 넘쳐서 배치될 수 있다. 즉, 일부 위젯들이 화면에 안보일 수 있다는 이야기이다. 그래서 크기랑 위치를 잘 따져서 배치해야 한다.
 * baselineAligned 속성을 false로 설정하면 위젯들의 배치에 기준이 없어진다. 보통 레이아웃의 왼쪽이나 위쪽에 딱 달라붙어 배치되는데, baselineAligned 속성을 true로 맞출 경우 위젯들의 서로 기준에 맞추어서 배치되게 된다. 책에 나와있는 예제는 horizontal 정렬에 버튼 3개를 배치하는데, baselineAligned 속성이 false일 경우 레이아웃의 윗부분에 딱 달라붙어 배치하지만 true일 경우 세 버튼의 중앙에 맞추어 배치가 되었다. 그리고 true는 생략할 수 있으므로 굳이 신경쓰지 않아도 잘 배치된다.
+
+이를 바탕으로 직접 풀어보기 5-1, 5-2, 5-3을 풀어보고 마치겠다.
+
+직접 풀어보기 5-1은 버튼 3개의 배치와 그 안에 있는 텍스트의 배치에 관한 문제이다. 문제를 보아하니 LinearLayout vertical 정렬에 버튼 3개가 각각 중앙, 왼쪽, 오른쪽으로 가 있다. 그리고 버튼 안의 텍스트는 각각 오른쪽 위, 왼쪽 중앙, 오른쪽 아래에 배치되어 있다. 버튼의 위치를 설정할
+ 때는 버튼의 layout_gravity 속성과 버튼의 텍스트 위치를 설정할 때는 버튼의 gravity 속성을 이용하면 된다. 그리고 속성에 두 값을 쓰고 싶다 하면 값들 사이에 |(pipe. or라는 뜻)를 넣어주면 된다. 단, 한 가지 유의사항이 있는데 안드로이드 스튜디오에서는 left, right는 쓰지 말도록 유도하는데, 대체로 사용할 값은 left 대신 start를, right 대신 end를 사용하도록 메시지가 나온다.
+
+![20171120-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20171120-01.jpg)    
+[Example5-1의 스크린샷]
+
+직접 풀어보기 5-2는 중첩 LinearLayout을 사용하여 배경색으로 레이아웃이 나누어진 것을 표현하는 문제이다. 중첩 LinearLayout은 전에 풀었던 문제에도 사용되었으며, 배경색을 나타내는 속성은 background 속성이다. 그리고 중첩 LinearLayout간의 크기가 동일하니 layout_weight 값은 전부 동일하게 해주면 된다.
+
+![20171120-02](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20171120-02.jpg)    
+[Example5-2의 스크린샷]
+
+직접 풀어보기 5-3은 XML을 사용하지 않고 java로만 레이아웃을 구성하는 문제인데, 이는 설명이 복잡하므로, 직접 아래에 있는 스크린샷과 깃허브에 올라와있는 MainActivity.java 코드를 비교해가며 확인하길 바란다. 그리고 실제로 이렇게는 잘 안 쓴다...
+
+![20171120-03](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20171120-03.jpg)    
+[Example5-3의 스크린샷]
