@@ -218,4 +218,18 @@ LayoutParams(레이아웃 파라미터)의 주요 속성은 다음과 같다.
 ***
 3행3열의 GridLayout을 간단하게 만들어보았다.
 ![Test1](https://i.imgur.com/0wHWrsB.png)  
-[코드예시](https://github.com/Jaram2017/android-findpeople/blob/Jiwoong/GridLayoutTest.xml)
+[코드예시](https://github.com/Jaram2017/android-findpeople/blob/Jiwoong/GridLayoutTest.xml)  
+  
+## [셀의 좌표]  
+그리드 레이아웃은 방향에 따라 셀을 연속적으로 배치하지만,
+임의로 셀 좌표에 배치할 수 있다.  
+  
+  
+### 3번 셀의 좌표를 (1,0)으로 배정해보았다. 
+![Imgur](https://i.imgur.com/FzTiSDw.png)  
+그림에서 처럼 강제로 이동한 후 그 이후에 다음 셀이 연속으로 배치된다.  
+  
+### 3번 셀의 좌표를 (1,1)으로 배정해보았다.
+![Imgur](https://i.imgur.com/LvUV7Zv.png)  
+그림에서와 같이 가운데로 이동한 후 그 이후에 다음 셀이 연속으로 배치된다.
+[코드예시](https://github.com/Jaram2017/android-findpeople/blob/Jiwoong/GridLayoutTest2.xml)
