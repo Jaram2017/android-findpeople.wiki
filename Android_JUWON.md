@@ -14,6 +14,7 @@
 10. [2017-10-08](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-10-08)
 11. [2017-10-29](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-10-29)
 12. [2017-11-06](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-11-06)
+13. [2017-11-20](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-11-20)
 
 ## 공부 책
 1. XML : XML 프로그래밍: 체계적으로 배우는 XML 원리와 응용, 한빛아카데미 (ISBN: 979-11-5664-181-0)
@@ -326,7 +327,7 @@ static clas iCat implements iAnimal() {
 
 ## 2017-10-01
 
-### 안드로이드: Chapter 04- 기본 위젯 익히기
+### 안드로이드: Chapter 04 - 기본 위젯 익히기
 
 이 챕터에서는 뷰가 무엇인지, 기본적으로 위젯을 어떻게 다뤄야 할지 배우게 된다.
 
@@ -386,7 +387,7 @@ id 속성에 대해서는 일단 [2017-09-10](https://github.com/Jaram2017/andro
 
 ## 2017-10-08
 
-### 안드로이드: Chapter 04- 기본 위젯 익히기
+### 안드로이드: Chapter 04 - 기본 위젯 익히기
 
 저번에 진행한 내용에 이어서 설명하도록 하겠다.    
 이번에는 위젯, 컨테이너 뷰별로 내용을 TextView, Button, EditText, CheckBox, Switch, ToggleButton, RadioButton, RadioGroup, ImageView, ImageButton 순으로 다룬다. 그리고 이것들을 이용해 Java에서 프로그램으로서 활용하는 것 등을 다룬다.
@@ -438,7 +439,7 @@ textView.setText("이것은 TextView입니다.");
 
 ## 2017-10-29
 
-### 안드로이드: Chapter 04- 기본 위젯 익히기
+### 안드로이드: Chapter 04 - 기본 위젯 익히기
 
 오늘은 Chapter 04의 나머지, '기본 위젯 활용하기' 에서 컴파운드버튼과 이미지에 관한 위젯을 설명하고 예제를 풀어 내용을 마무리하겠다.
 
@@ -476,7 +477,7 @@ textView.setText("이것은 TextView입니다.");
 
 ## 2017-11-06
 
-### 안드로이드: Chapter 04- 기본 위젯 익히기
+### 안드로이드: Chapter 04 - 기본 위젯 익히기
 
 오늘은 이 챕터의 마지막에 있는 예제 3개를 풀어보는 것으로 이 챕터를 마무리하겠다. 여태 배운 내용만 잘 활용하면 쉽게 풀 수 있다.
 
@@ -509,3 +510,15 @@ EditText가 눌릴 때마다 적힌 글자가 Toast 메시지로 나오도록 �
 
 ![20171106-05](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20171106-05.jpg)
 [Problem4-9의 스크린샷]
+
+## 2017-11-20
+
+### 안드로이드: Chapter 05 - 레이아웃 익히기
+
+레이아웃은 버튼, 텍스트뷰 등의 위젯들이 존재하는 공간이다. 여태 연습문제에서도 항상 사용해 왔는데, 여태까지는 전부 LinearLayout만 사용해서 제작하였다. 이 챕터에서는 다른 형태의 레이아웃도 배워본다.
+
+일단 레이아웃에서 자주 사용되는 속성들이 몇 개 있다.
+
+안드로이드에서 자주 사용되는 레이아웃은 다음과 같다.
+
+이 리스트 중 LinearLayout을 압도적으로 많이 쓴다. 하지만 앱의 형태나 기능상 다른 레이아웃을 사용해야 하는 때도 생기므로 내용을 잘 알아두면 좋다.
