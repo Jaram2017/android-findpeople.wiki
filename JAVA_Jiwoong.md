@@ -300,20 +300,54 @@ abstract class Calculator{
 *** 
 ## [11/20] ##
   
-## JDK의 주요 패키지
-* java.lang
-** 스트링, 수학 함수, 입출력 등 자바 프로그래밍에 필요한 기본적인 클래스와 인터페이스  
-** 자동으로 import 됨 - import 문 필요 없음
+### JDK의 주요 패키지
+* java.lang  
+  * 스트링, 수학 함수, 입출력 등 자바 프로그래밍에 필요한 기본적인 클래스와 인터페이스   
+  * 자동으로 import 됨 - import 문 필요 없음  
   
 * java.util  
-** 날짜, 시간, 벡터, 해시맵 등과 같은 다양한 유틸리티 클래스와 인터페이스 제공  
+  * 날짜, 시간, 벡터, 해시맵 등과 같은 다양한 유틸리티 클래스와 인터페이스 제공  
   
 * java.io  
-** 키보드, 모니터, 프린터, 디스크 등에 입출력을 할 수 있는 클래스와 인터페이스 제공  
+  * 키보드, 모니터, 프린터, 디스크 등에 입출력을 할 수 있는 클래스와 인터페이스 제공    
   
 * java.awt  
-** GUI 프로그램을 작성하기 위한 AWT 패키지  
+  * GUI 프로그램을 작성하기 위한 AWT 패키지   
   
 * java.swing
-** GUI 프로그래밍을 작성하기 위한 스윙 패키지  
+  * GUI 프로그래밍을 작성하기 위한 스윙 패키지  
   
+### Object 클래스
+* 모든 자바 클래스는 반드시 Object를 상속받도록 자동 컴파일  
+  * 모든 클래스의 수퍼 클래스  
+  * 모든 클래스가 상속받는 공통 메소드 포함  
+  
+| 메소드                     | 설명                                                        |
+|----------------------------|-------------------------------------------------------------|
+| boolean equals(Object obj) | obj가 가리키는 객체와 현재 객체를 비교하여 같으면 true 리턴 |
+| Class getClass()           | 현 객체의 런타임 클래스를 리턴                              |
+| int hashCode()             | 현 객체에 대한 해시 코드 값 리턴                            |
+| String toString()          | 현 객체에 대한 문자열 표현을 리턴                           |
+| void notify()              | 현 객체에 대해 대기하고 있는 하나의 스레드를 깨운다.        |
+| void notifyAll()           | 현 객체에 대해 대기하고 있는 모든 스레드를 깨운다.          |
+| void wait()                | 다른 스레드가 깨울 때까지 현재 스레드를 대기하게 한다.      |
+  
+  
+* Object 클래스로 객체 속성 알아내기 (예시)  
+```{.java}
+class Point {
+	int x, y;
+	public Point(int x, int y) {
+		this.x = x; this.y = y;
+	}
+}
+
+public class ObjectPropertyEx {
+	public static void main(String[] args) {
+		Point p = new Point(2, 3);
+		System.out.println(p.getClass().getName()); // 클래스 이름
+		System.out.println(p.hashCode()); // 해시 코드 값 
+		System.out.println(p.toString()); // 객체의 문자열 
+	}
+}
+```  
